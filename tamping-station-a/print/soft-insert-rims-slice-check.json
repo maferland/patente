@@ -1,0 +1,75 @@
+{
+  "baseline_sha256": "ac167b70048231608d7b9c7aa7fb2b0eb061653cc59a33ac05ed92483f91eca6",
+  "project_sha256": "11faf4e588f864c6989e9f047f4caf505d37805f770866f6de05068e0376e656",
+  "changed_geometry": [
+    "Cradle",
+    "Leveler Basket",
+    "Tamper Basket"
+  ],
+  "radii_mm": {
+    "cradle": 1.0,
+    "baskets": 0.85
+  },
+  "plates": [
+    {
+      "plate": 1,
+      "name": "Tray",
+      "parts_and_filaments": [
+        [
+          "Tray_1",
+          "1"
+        ]
+      ],
+      "gcode_layer_count": 118,
+      "grams": 200.2
+    },
+    {
+      "plate": 2,
+      "name": "Cradle and baskets",
+      "parts_and_filaments": [
+        [
+          "Leveler basket_1",
+          "2"
+        ],
+        [
+          "Portafilter cradle_1",
+          "2"
+        ],
+        [
+          "Removable cradle seat_1",
+          "2"
+        ],
+        [
+          "Tamper basket_1",
+          "2"
+        ]
+      ],
+      "gcode_layer_count": 312,
+      "grams": 93.2
+    },
+    {
+      "plate": 3,
+      "name": "Swept-rim knock bin",
+      "parts_and_filaments": [
+        [
+          "knock-bin-swept_1",
+          "1"
+        ]
+      ],
+      "gcode_layer_count": 498,
+      "grams": 199.54
+    },
+    {
+      "plate": 4,
+      "name": "Ballast base",
+      "parts_and_filaments": [
+        [
+          "Ballast base_1",
+          "1"
+        ]
+      ],
+      "gcode_layer_count": 120,
+      "grams": 80.21
+    }
+  ]
+}

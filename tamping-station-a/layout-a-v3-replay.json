@@ -1,0 +1,4411 @@
+{
+  "about": {
+    "design": "layout-a-v3",
+    "format": "solidcraft/77",
+    "replay": "solidcraft-cli eval script.json (timeline.add steps need a build that reads this design format)",
+    "version": "0.54.1"
+  },
+  "commands": [
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "234 mm",
+        "name": "tray_length",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "160 mm",
+        "name": "tray_width",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "14 mm",
+        "name": "tray_height",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "11.5 mm",
+        "name": "deck_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "23 mm",
+        "name": "corner_r",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.3 mm",
+        "name": "rim",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "19 mm",
+        "name": "foot_inset",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "16 mm",
+        "name": "foot_pad",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.4 mm",
+        "name": "foot_clearance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "2.2 mm",
+        "name": "foot_depth",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "60.5 mm",
+        "name": "tool_well",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "76 mm",
+        "name": "wdt_well",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "43 mm",
+        "name": "cup_x",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "109 mm",
+        "name": "cup_from_back",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "74 mm",
+        "name": "cup_outer",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "64 mm",
+        "name": "cup_inner",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "54 mm",
+        "name": "cup_height",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "58 mm",
+        "name": "plug_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.1 mm",
+        "name": "plug_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.5 mm",
+        "name": "plug_clear",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "25 mm",
+        "name": "plug_flat",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "3.2 mm",
+        "name": "slot_width",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "44 mm",
+        "name": "seat_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "4 mm",
+        "name": "seat_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "60.5 mm",
+        "name": "seat_opening",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.375 mm",
+        "name": "seat_clear",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "38 mm",
+        "name": "notch_width",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "15 mm",
+        "name": "notch_sill",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "4 mm",
+        "name": "lock_pin",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.5 mm",
+        "name": "lock_pin_clearance",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "13 mm",
+        "name": "lock_tongue",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.6 mm",
+        "name": "lock_gap",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5.5 mm",
+        "name": "lock_ear",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "tray_width-cup_from_back+46.5 mm",
+        "name": "lock_y",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "deck_z+7.8 mm",
+        "name": "lock_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "8 mm",
+        "name": "box_gap",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "tray_length+box_gap",
+        "name": "box_x",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "15 mm",
+        "name": "box_y",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "120 mm",
+        "name": "box_w",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "130 mm",
+        "name": "box_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "120 mm",
+        "name": "box_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "17 mm",
+        "name": "box_r",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5 mm",
+        "name": "box_wall",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "24 mm",
+        "name": "ballast_h",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "4 mm",
+        "name": "ballast_floor",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "20.4 mm",
+        "name": "bin_bottom",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "5 mm",
+        "name": "bin_floor",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "25 mm",
+        "name": "dowel_d",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "0.7 mm",
+        "name": "dowel_fit",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "box_y+55 mm",
+        "name": "bar_y",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "expression": "96 mm",
+        "name": "bar_z",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Tray"
+          ],
+          "corner": [
+            0.0,
+            "tray_width-(0 mm)-(tray_width)",
+            0.0
+          ],
+          "height": "tray_height",
+          "id": 1,
+          "length": "tray_length",
+          "name": "Tray blank",
+          "operation": "new_body",
+          "param_names": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "requested_body_names": [
+            "Tray"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tray_width"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Tray",
+          "edge_names": [
+            "F1:+y|F1:-x",
+            "F1:+x|F1:+y",
+            "F1:+x|F1:-y",
+            "F1:-x|F1:-y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                14.0
+              ],
+              "min": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                14.0
+              ],
+              "min": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                14.0
+              ],
+              "min": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                14.0
+              ],
+              "min": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              0.0,
+              160.0,
+              7.0
+            ],
+            [
+              234.0,
+              160.0,
+              7.0
+            ],
+            [
+              234.0,
+              0.0,
+              7.0
+            ],
+            [
+              0.0,
+              0.0,
+              7.0
+            ]
+          ],
+          "id": 2,
+          "name": "Rounded tray corners",
+          "param_names": [
+            "d4"
+          ],
+          "radius": "corner_r",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "DeckTool"
+          ],
+          "corner": [
+            "rim",
+            "tray_width-(rim)-(tray_width-2*rim)",
+            "deck_z"
+          ],
+          "height": "6",
+          "id": 3,
+          "length": "tray_length-2*rim",
+          "name": "Deck recess tool",
+          "operation": "new_body",
+          "param_names": [
+            "d5",
+            "d6",
+            "d7"
+          ],
+          "requested_body_names": [
+            "DeckTool"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "tray_width-2*rim"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "DeckTool",
+          "edge_names": [
+            "F3:+y|F3:-x",
+            "F3:+x|F3:+y",
+            "F3:+x|F3:-y",
+            "F3:-x|F3:-y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                230.70000000000002,
+                156.7,
+                17.5
+              ],
+              "min": [
+                3.3,
+                3.299999999999983,
+                11.5
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                230.70000000000002,
+                156.7,
+                17.5
+              ],
+              "min": [
+                3.3,
+                3.299999999999983,
+                11.5
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                230.70000000000002,
+                156.7,
+                17.5
+              ],
+              "min": [
+                3.3,
+                3.299999999999983,
+                11.5
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                230.70000000000002,
+                156.7,
+                17.5
+              ],
+              "min": [
+                3.3,
+                3.299999999999983,
+                11.5
+              ]
+            }
+          ],
+          "edges": [
+            [
+              3.3,
+              156.7,
+              15.0
+            ],
+            [
+              230.7,
+              156.7,
+              15.0
+            ],
+            [
+              230.7,
+              3.3000000000000114,
+              15.0
+            ],
+            [
+              3.3,
+              3.3000000000000114,
+              15.0
+            ]
+          ],
+          "id": 4,
+          "name": "Round the deck recess",
+          "param_names": [
+            "d8"
+          ],
+          "radius": "corner_r-rim",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 5,
+          "keep_tools": false,
+          "name": "Shallow catch lip",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "Tray",
+          "tools": [
+            "DeckTool"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Tray",
+          "distance": "0.6",
+          "edge_names": [
+            "F1:+y|F1:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                14.000000000000002
+              ],
+              "min": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              117.0,
+              160.0,
+              0.0
+            ]
+          ],
+          "id": 6,
+          "name": "Relieve bottom print edge",
+          "param_names": [
+            "d9"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Tray",
+          "edge_names": [
+            "F1:+y|F1:+z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                14.000000000000002
+              ],
+              "min": [
+                -3.552713678800501e-15,
+                -1.1102230246251565e-16,
+                -1.0593007952290203e-12
+              ]
+            }
+          ],
+          "edges": [
+            [
+              117.0,
+              160.0,
+              14.0
+            ]
+          ],
+          "id": 7,
+          "name": "Soften rim edge",
+          "param_names": [
+            "d10"
+          ],
+          "radius": "0.65",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            120.0,
+            "tray_width-(115 mm)",
+            7.0
+          ],
+          "height": "10",
+          "id": 8,
+          "name": "Tamper well",
+          "operation": "cut",
+          "param_names": [
+            "d11",
+            "d12"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(tool_well) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            120.0,
+            "tray_width-(144 mm)",
+            7.5
+          ],
+          "height": "10",
+          "id": 9,
+          "name": "Tamper finger recess",
+          "operation": "cut",
+          "param_names": [
+            "d13",
+            "d14"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            102.0,
+            "tray_width-(44 mm)",
+            7.0
+          ],
+          "height": "10",
+          "id": 10,
+          "name": "Leveler well",
+          "operation": "cut",
+          "param_names": [
+            "d15",
+            "d16"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(tool_well) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            102.0,
+            "tray_width-(73 mm)",
+            7.5
+          ],
+          "height": "10",
+          "id": 11,
+          "name": "Leveler finger recess",
+          "operation": "cut",
+          "param_names": [
+            "d17",
+            "d18"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            181.0,
+            "tray_width-(54 mm)",
+            8.0
+          ],
+          "height": "10",
+          "id": 12,
+          "name": "WDT dock",
+          "operation": "cut",
+          "param_names": [
+            "d19",
+            "d20"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(wdt_well) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            181.0,
+            "tray_width-(91 mm)",
+            8.5
+          ],
+          "height": "10",
+          "id": 13,
+          "name": "WDT finger recess",
+          "operation": "cut",
+          "param_names": [
+            "d21",
+            "d22"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x",
+            "tray_width-(cup_from_back)",
+            "deck_z-plug_h-0.1 mm"
+          ],
+          "body_names": [
+            "PlugTool"
+          ],
+          "height": "8",
+          "id": 14,
+          "name": "Cradle recess tool",
+          "operation": "new_body",
+          "param_names": [
+            "d23",
+            "d24"
+          ],
+          "radius": "(plug_d+2*plug_clear) / 2",
+          "requested_body_names": [
+            "PlugTool"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "cup_x-plug_d",
+            "tray_width-(cup_from_back+plug_flat+plug_clear)-(plug_d)",
+            7.0
+          ],
+          "height": "12",
+          "id": 15,
+          "length": "2*plug_d",
+          "name": "Set cradle recess key",
+          "operation": "cut",
+          "param_names": [
+            "d25",
+            "d26",
+            "d27"
+          ],
+          "participants": [
+            "PlugTool"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "plug_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 16,
+          "keep_tools": false,
+          "name": "Keyed cradle socket",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "Tray",
+          "tools": [
+            "PlugTool"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "ScreenRack"
+          ],
+          "corner": [
+            5.0,
+            "tray_width-(21 mm)-(16 mm)",
+            "deck_z-0.45 mm"
+          ],
+          "height": "12.45",
+          "id": 17,
+          "length": "69",
+          "name": "Puck-screen rack blank",
+          "operation": "new_body",
+          "param_names": [
+            "d28",
+            "d29",
+            "d30"
+          ],
+          "requested_body_names": [
+            "ScreenRack"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "16"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "ScreenRack",
+          "edge_names": [
+            "F17:+y|F17:-x",
+            "F17:+x|F17:+y",
+            "F17:+x|F17:-y",
+            "F17:-x|F17:-y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                74.0,
+                139.0,
+                23.5
+              ],
+              "min": [
+                5.0,
+                123.0,
+                11.05
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                74.0,
+                139.0,
+                23.5
+              ],
+              "min": [
+                5.0,
+                123.0,
+                11.05
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                74.0,
+                139.0,
+                23.5
+              ],
+              "min": [
+                5.0,
+                123.0,
+                11.05
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                74.0,
+                139.0,
+                23.5
+              ],
+              "min": [
+                5.0,
+                123.0,
+                11.05
+              ]
+            }
+          ],
+          "edges": [
+            [
+              5.0,
+              139.0,
+              17.0
+            ],
+            [
+              74.0,
+              139.0,
+              17.0
+            ],
+            [
+              74.0,
+              123.0,
+              17.0
+            ],
+            [
+              5.0,
+              123.0,
+              17.0
+            ]
+          ],
+          "id": 18,
+          "name": "Round screen rack corners",
+          "param_names": [
+            "d31"
+          ],
+          "radius": "3",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 19,
+          "keep_tools": false,
+          "name": "Join screen rack to deck",
+          "operation": "join",
+          "suppressed": false,
+          "target": "Tray",
+          "tools": [
+            "ScreenRack"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            8.75,
+            "tray_width-(29 mm-slot_width/2)-(slot_width)",
+            "deck_z-1.3 mm"
+          ],
+          "height": "18",
+          "id": 20,
+          "length": "61.5",
+          "name": "Puck screen slot",
+          "operation": "cut",
+          "param_names": [
+            "d32",
+            "d33",
+            "d34"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "slot_width"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            39.5,
+            "tray_width-(36 mm)",
+            "deck_z+6 mm"
+          ],
+          "height": "9",
+          "id": 21,
+          "name": "Screen finger notch",
+          "operation": "cut",
+          "param_names": [
+            "d35",
+            "d36"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "foot_inset",
+            "tray_width-(foot_inset)",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 22,
+          "name": "Rubber foot pocket 1",
+          "operation": "cut",
+          "param_names": [
+            "d37",
+            "d38"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "tray_length-foot_inset",
+            "tray_width-(foot_inset)",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 23,
+          "name": "Rubber foot pocket 2",
+          "operation": "cut",
+          "param_names": [
+            "d39",
+            "d40"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "foot_inset",
+            "tray_width-(tray_width-foot_inset)",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 24,
+          "name": "Rubber foot pocket 3",
+          "operation": "cut",
+          "param_names": [
+            "d41",
+            "d42"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "tray_length-foot_inset",
+            "tray_width-(tray_width-foot_inset)",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 25,
+          "name": "Rubber foot pocket 4",
+          "operation": "cut",
+          "param_names": [
+            "d43",
+            "d44"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x",
+            "tray_width-(cup_from_back)",
+            "deck_z"
+          ],
+          "body_names": [
+            "Cradle"
+          ],
+          "height": "cup_height",
+          "id": 26,
+          "name": "Portafilter cup",
+          "operation": "new_body",
+          "param_names": [
+            "d45",
+            "d46"
+          ],
+          "radius": "(cup_outer) / 2",
+          "requested_body_names": [
+            "Cradle"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Cradle",
+          "distance": "5.5",
+          "edge_names": [
+            "F26:bottom|F26:side"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                79.97852407605296,
+                87.97852407605296,
+                65.50000000000001
+              ],
+              "min": [
+                6.021475923947051,
+                14.021475923947047,
+                11.499999999999996
+              ]
+            }
+          ],
+          "edges": [
+            [
+              80.0,
+              51.0,
+              11.5
+            ]
+          ],
+          "id": 27,
+          "name": "Tapered cradle heel",
+          "param_names": [
+            "d47"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Cradle",
+          "edge_names": [
+            "F26:side|F26:top"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                79.97852407605298,
+                87.97852407605296,
+                65.50000000000001
+              ],
+              "min": [
+                6.021475923947048,
+                14.021475923947012,
+                11.499999999999806
+              ]
+            }
+          ],
+          "edges": [
+            [
+              80.0,
+              51.0,
+              65.5
+            ]
+          ],
+          "id": 28,
+          "name": "Round cup rim",
+          "param_names": [
+            "d48"
+          ],
+          "radius": "0.6",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x",
+            "tray_width-(cup_from_back)",
+            "deck_z+5 mm"
+          ],
+          "height": "cup_height",
+          "id": 29,
+          "name": "Hollow cup",
+          "operation": "cut",
+          "param_names": [
+            "d49",
+            "d50"
+          ],
+          "participants": [
+            "Cradle"
+          ],
+          "radius": "(cup_inner) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x",
+            "tray_width-(cup_from_back)",
+            "deck_z-plug_h"
+          ],
+          "body_names": [
+            "Locator"
+          ],
+          "height": "plug_h+0.25 mm",
+          "id": 30,
+          "name": "Cradle locator",
+          "operation": "new_body",
+          "param_names": [
+            "d51",
+            "d52"
+          ],
+          "radius": "(plug_d) / 2",
+          "requested_body_names": [
+            "Locator"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "cup_x-plug_d",
+            "tray_width-(cup_from_back+plug_flat)-(plug_d)",
+            "deck_z-plug_h-1 mm"
+          ],
+          "height": "plug_h+2 mm",
+          "id": 31,
+          "length": "2*plug_d",
+          "name": "Index locator to handle notch",
+          "operation": "cut",
+          "param_names": [
+            "d53",
+            "d54",
+            "d55"
+          ],
+          "participants": [
+            "Locator"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "plug_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 32,
+          "keep_tools": false,
+          "name": "Join locator to cup",
+          "operation": "join",
+          "suppressed": false,
+          "target": "Cradle",
+          "tools": [
+            "Locator"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "NotchTool"
+          ],
+          "corner": [
+            "cup_x-notch_width/2",
+            "tray_width-(cup_from_back)-(47 mm)",
+            "deck_z+notch_sill"
+          ],
+          "height": "cup_height",
+          "id": 33,
+          "length": "notch_width",
+          "name": "Handle notch tool",
+          "operation": "new_body",
+          "param_names": [
+            "d56",
+            "d57",
+            "d58"
+          ],
+          "requested_body_names": [
+            "NotchTool"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "47"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "NotchTool",
+          "edge_names": [
+            "F33:-x|F33:-z",
+            "F33:+x|F33:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              "max": [
+                62.0,
+                51.0,
+                80.5
+              ],
+              "min": [
+                24.0,
+                4.0,
+                26.5
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "max": [
+                62.0,
+                51.0,
+                80.5
+              ],
+              "min": [
+                24.0,
+                4.0,
+                26.5
+              ]
+            }
+          ],
+          "edges": [
+            [
+              24.0,
+              28.0,
+              26.5
+            ],
+            [
+              62.0,
+              28.0,
+              26.5
+            ]
+          ],
+          "id": 34,
+          "name": "Round handle notch roots",
+          "param_names": [
+            "d59"
+          ],
+          "radius": "4",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 35,
+          "keep_tools": false,
+          "name": "Open front handle notch",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "Cradle",
+          "tools": [
+            "NotchTool"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "LedgeR"
+          ],
+          "corner": [
+            "cup_x+cup_inner/2-2.6 mm",
+            "tray_width-(cup_from_back-4.5 mm)-(9 mm)",
+            "deck_z+seat_z-3.4 mm"
+          ],
+          "height": "3.4",
+          "id": 36,
+          "length": "3.8",
+          "name": "Right seat ledge blank",
+          "operation": "new_body",
+          "param_names": [
+            "d60",
+            "d61",
+            "d62"
+          ],
+          "requested_body_names": [
+            "LedgeR"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "9"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "LedgeR",
+          "distance": "3.1",
+          "edge_names": [
+            "F36:-x|F36:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              "max": [
+                76.2,
+                55.5,
+                55.5
+              ],
+              "min": [
+                72.4,
+                46.5,
+                52.1
+              ]
+            }
+          ],
+          "edges": [
+            [
+              72.4,
+              51.0,
+              52.1
+            ]
+          ],
+          "id": 37,
+          "name": "Right ledge self-support chamfer",
+          "param_names": [
+            "d63"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "LedgeL"
+          ],
+          "corner": [
+            "cup_x-cup_inner/2-1.2 mm",
+            "tray_width-(cup_from_back-4.5 mm)-(9 mm)",
+            "deck_z+seat_z-3.4 mm"
+          ],
+          "height": "3.4",
+          "id": 38,
+          "length": "3.8",
+          "name": "Left seat ledge blank",
+          "operation": "new_body",
+          "param_names": [
+            "d64",
+            "d65",
+            "d66"
+          ],
+          "requested_body_names": [
+            "LedgeL"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "9"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "LedgeL",
+          "distance": "3.1",
+          "edge_names": [
+            "F38:+x|F38:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "max": [
+                13.600000000000001,
+                55.5,
+                55.5
+              ],
+              "min": [
+                9.8,
+                46.5,
+                52.1
+              ]
+            }
+          ],
+          "edges": [
+            [
+              13.6,
+              51.0,
+              52.1
+            ]
+          ],
+          "id": 39,
+          "name": "Left ledge self-support chamfer",
+          "param_names": [
+            "d67"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "LedgeB"
+          ],
+          "corner": [
+            "cup_x-4.5 mm",
+            "tray_width-(cup_from_back-cup_inner/2-1.2 mm)-(3.8 mm)",
+            "deck_z+seat_z-3.4 mm"
+          ],
+          "height": "3.4",
+          "id": 40,
+          "length": "9",
+          "name": "Rear seat ledge blank",
+          "operation": "new_body",
+          "param_names": [
+            "d68",
+            "d69",
+            "d70"
+          ],
+          "requested_body_names": [
+            "LedgeB"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3.8"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "LedgeB",
+          "distance": "3.1",
+          "edge_names": [
+            "F40:-y|F40:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                47.5,
+                84.2,
+                55.5
+              ],
+              "min": [
+                38.5,
+                80.4,
+                52.1
+              ]
+            }
+          ],
+          "edges": [
+            [
+              43.0,
+              80.4,
+              52.1
+            ]
+          ],
+          "id": 41,
+          "name": "Rear ledge self-support chamfer",
+          "param_names": [
+            "d71"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 42,
+          "keep_tools": false,
+          "name": "Three ledges under removable seat",
+          "operation": "join",
+          "suppressed": false,
+          "target": "Cradle",
+          "tools": [
+            "LedgeR",
+            "LedgeL",
+            "LedgeB"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x",
+            "tray_width-(cup_from_back)",
+            "deck_z+seat_z"
+          ],
+          "body_names": [
+            "Seat Blank"
+          ],
+          "height": "seat_h",
+          "id": 43,
+          "name": "Removable seat blank",
+          "operation": "new_body",
+          "param_names": [
+            "d72",
+            "d73"
+          ],
+          "radius": "(cup_inner-2*seat_clear) / 2",
+          "requested_body_names": [
+            "Seat Blank"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x",
+            "tray_width-(cup_from_back)",
+            "deck_z+seat_z-1 mm"
+          ],
+          "height": "seat_h+2 mm",
+          "id": 44,
+          "name": "Seat fit opening (provisional)",
+          "operation": "cut",
+          "param_names": [
+            "d74",
+            "d75"
+          ],
+          "participants": [
+            "Seat Blank"
+          ],
+          "radius": "(seat_opening) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            "cup_x-notch_width/2",
+            "tray_width-(cup_from_back)-(40 mm)",
+            "deck_z+seat_z-1 mm"
+          ],
+          "height": "seat_h+2 mm",
+          "id": 45,
+          "length": "notch_width",
+          "name": "Seat handle clearance",
+          "operation": "cut",
+          "param_names": [
+            "d76",
+            "d77",
+            "d78"
+          ],
+          "participants": [
+            "Seat Blank"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "40"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "cup_x+(cup_outer/2+0.15 mm)*cos(124 deg)",
+            "tray_width-(cup_from_back+(cup_outer/2+0.15 mm)*sin(124 deg))",
+            "deck_z+6.3 mm"
+          ],
+          "height": "cup_height-7.5 mm",
+          "id": 46,
+          "name": "Flute seed",
+          "operation": "cut",
+          "param_names": [
+            "d79",
+            "d80"
+          ],
+          "participants": [
+            "Cradle"
+          ],
+          "radius": "(1.5 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "features": [
+            46
+          ],
+          "id": 47,
+          "name": "Fine vertical flutes",
+          "param_names": [
+            "d81",
+            "d82"
+          ],
+          "pattern": {
+            "angle": "292 deg",
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "count": "59",
+            "origin": [
+              "cup_x",
+              "tray_width-(cup_from_back)",
+              0.0
+            ],
+            "type": "circular"
+          },
+          "suppressed": false,
+          "type": "pattern"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Tray",
+          "distance": "0.3",
+          "edge_names": [
+            "F1:-z|F22:side",
+            "F1:-z|F23:side",
+            "F1:-z|F24:side",
+            "F1:-z|F25:side"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                23.500000000000004
+              ],
+              "min": [
+                -2.1316282072803006e-14,
+                -2.1316282072803006e-14,
+                -1.0593007952290203e-12
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                23.500000000000004
+              ],
+              "min": [
+                -2.1316282072803006e-14,
+                -2.1316282072803006e-14,
+                -1.0593007952290203e-12
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                23.500000000000004
+              ],
+              "min": [
+                -2.1316282072803006e-14,
+                -2.1316282072803006e-14,
+                -1.0593007952290203e-12
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                234.0,
+                160.0,
+                23.500000000000004
+              ],
+              "min": [
+                -2.1316282072803006e-14,
+                -2.1316282072803006e-14,
+                -1.0593007952290203e-12
+              ]
+            }
+          ],
+          "edges": [
+            [
+              27.2,
+              141.0,
+              0.0
+            ],
+            [
+              223.2,
+              141.0,
+              0.0
+            ],
+            [
+              27.2,
+              19.0,
+              0.0
+            ],
+            [
+              223.2,
+              19.0,
+              0.0
+            ]
+          ],
+          "id": 48,
+          "name": "Rubber-pad pocket entry bevels",
+          "param_names": [
+            "d83"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Left Ear"
+          ],
+          "corner": [
+            "cup_x-lock_tongue/2-lock_gap-lock_ear",
+            "lock_y-7.5 mm",
+            "deck_z-0.4 mm"
+          ],
+          "height": "13.4",
+          "id": 49,
+          "length": "lock_ear",
+          "name": "Left pin receiver",
+          "operation": "new_body",
+          "param_names": [
+            "d84",
+            "d85",
+            "d86"
+          ],
+          "requested_body_names": [
+            "Left Ear"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "15"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Left Ear",
+          "edge_names": [
+            "F49:-x|F49:-y",
+            "F49:+x|F49:-y",
+            "F49:+x|F49:+y",
+            "F49:+y|F49:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                35.9,
+                105.0,
+                24.5
+              ],
+              "min": [
+                30.4,
+                90.0,
+                11.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                35.9,
+                105.0,
+                24.5
+              ],
+              "min": [
+                30.4,
+                90.0,
+                11.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                35.9,
+                105.0,
+                24.5
+              ],
+              "min": [
+                30.4,
+                90.0,
+                11.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                35.9,
+                105.0,
+                24.5
+              ],
+              "min": [
+                30.4,
+                90.0,
+                11.1
+              ]
+            }
+          ],
+          "edges": [
+            [
+              30.4,
+              90.0,
+              19.0
+            ],
+            [
+              35.9,
+              90.0,
+              19.0
+            ],
+            [
+              35.9,
+              105.0,
+              19.0
+            ],
+            [
+              30.4,
+              105.0,
+              19.0
+            ]
+          ],
+          "id": 50,
+          "name": "Round left receiver corners",
+          "param_names": [
+            "d87"
+          ],
+          "radius": "1",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Right Ear"
+          ],
+          "corner": [
+            "cup_x+lock_tongue/2+lock_gap",
+            "lock_y-7.5 mm",
+            "deck_z-0.4 mm"
+          ],
+          "height": "13.4",
+          "id": 51,
+          "length": "lock_ear",
+          "name": "Right pin receiver",
+          "operation": "new_body",
+          "param_names": [
+            "d88",
+            "d89",
+            "d90"
+          ],
+          "requested_body_names": [
+            "Right Ear"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "15"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Right Ear",
+          "edge_names": [
+            "F51:-x|F51:-y",
+            "F51:+x|F51:-y",
+            "F51:+x|F51:+y",
+            "F51:+y|F51:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                55.6,
+                105.0,
+                24.5
+              ],
+              "min": [
+                50.1,
+                90.0,
+                11.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                55.6,
+                105.0,
+                24.5
+              ],
+              "min": [
+                50.1,
+                90.0,
+                11.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                55.6,
+                105.0,
+                24.5
+              ],
+              "min": [
+                50.1,
+                90.0,
+                11.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                55.6,
+                105.0,
+                24.5
+              ],
+              "min": [
+                50.1,
+                90.0,
+                11.1
+              ]
+            }
+          ],
+          "edges": [
+            [
+              50.1,
+              90.0,
+              19.0
+            ],
+            [
+              55.6,
+              90.0,
+              19.0
+            ],
+            [
+              55.6,
+              105.0,
+              19.0
+            ],
+            [
+              50.1,
+              105.0,
+              19.0
+            ]
+          ],
+          "id": 52,
+          "name": "Round right receiver corners",
+          "param_names": [
+            "d91"
+          ],
+          "radius": "1",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 53,
+          "keep_tools": false,
+          "name": "Join both pin receivers to tray",
+          "operation": "join",
+          "suppressed": false,
+          "target": "Tray",
+          "tools": [
+            "Left Ear",
+            "Right Ear"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Lock Tongue"
+          ],
+          "corner": [
+            "cup_x-lock_tongue/2",
+            "tray_width-cup_from_back+32.1 mm",
+            "deck_z+0.6 mm"
+          ],
+          "height": "12.4",
+          "id": 54,
+          "length": "lock_tongue",
+          "name": "Cradle locking tongue",
+          "operation": "new_body",
+          "param_names": [
+            "d92",
+            "d93",
+            "d94"
+          ],
+          "requested_body_names": [
+            "Lock Tongue"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "20.4"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Lock Tongue",
+          "edge_names": [
+            "F54:+y|F54:-x",
+            "F54:+x|F54:+y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                49.5,
+                103.5,
+                24.5
+              ],
+              "min": [
+                36.5,
+                83.1,
+                12.1
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                49.5,
+                103.5,
+                24.5
+              ],
+              "min": [
+                36.5,
+                83.1,
+                12.1
+              ]
+            }
+          ],
+          "edges": [
+            [
+              36.5,
+              103.5,
+              19.0
+            ],
+            [
+              49.5,
+              103.5,
+              19.0
+            ]
+          ],
+          "id": 55,
+          "name": "Round tongue grip corners",
+          "param_names": [
+            "d95"
+          ],
+          "radius": "1.5",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 56,
+          "keep_tools": false,
+          "name": "Join rear locking tongue to cradle",
+          "operation": "join",
+          "suppressed": false,
+          "target": "Cradle",
+          "tools": [
+            "Lock Tongue"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            "cup_x-25 mm",
+            "lock_y",
+            "lock_z"
+          ],
+          "height": "50",
+          "id": 57,
+          "name": "Line bore both tray receivers",
+          "operation": "cut",
+          "param_names": [
+            "d96",
+            "d97"
+          ],
+          "participants": [
+            "Tray"
+          ],
+          "radius": "(lock_pin+lock_pin_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            "cup_x-25 mm",
+            "lock_y",
+            "lock_z"
+          ],
+          "height": "50",
+          "id": 58,
+          "name": "Line bore the cradle tongue",
+          "operation": "cut",
+          "param_names": [
+            "d98",
+            "d99"
+          ],
+          "participants": [
+            "Cradle"
+          ],
+          "radius": "(lock_pin+lock_pin_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Ballast Shoe"
+          ],
+          "corner": [
+            "box_x",
+            "box_y",
+            0.0
+          ],
+          "height": "ballast_h",
+          "id": 59,
+          "length": "box_w",
+          "name": "Ballast shoe outer block",
+          "operation": "new_body",
+          "param_names": [
+            "d100",
+            "d101",
+            "d102"
+          ],
+          "requested_body_names": [
+            "Ballast Shoe"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "box_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Ballast Shoe",
+          "edge_names": [
+            "F59:-x|F59:-y",
+            "F59:+x|F59:-y",
+            "F59:+x|F59:+y",
+            "F59:+y|F59:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                0.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                0.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              242.0,
+              15.0,
+              12.0
+            ],
+            [
+              362.0,
+              15.0,
+              12.0
+            ],
+            [
+              362.0,
+              145.0,
+              12.0
+            ],
+            [
+              242.0,
+              145.0,
+              12.0
+            ]
+          ],
+          "id": 60,
+          "name": "Round the ballast base corners",
+          "param_names": [
+            "d103"
+          ],
+          "radius": "box_r",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Ballast Shoe",
+          "distance": "0.6",
+          "edge_names": [
+            "F59:-y|F59:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                0.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              302.0,
+              15.0,
+              0.0
+            ]
+          ],
+          "id": 61,
+          "name": "Relieve the shoe first layer",
+          "param_names": [
+            "d104"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Shoe Tool"
+          ],
+          "corner": [
+            "box_x+box_wall",
+            "box_y+box_wall",
+            "ballast_floor"
+          ],
+          "height": "ballast_h",
+          "id": 62,
+          "length": "box_w-2*box_wall",
+          "name": "Ballast cavity cutter",
+          "operation": "new_body",
+          "param_names": [
+            "d105",
+            "d106",
+            "d107"
+          ],
+          "requested_body_names": [
+            "Shoe Tool"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "box_d-2*box_wall"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Shoe Tool",
+          "edge_names": [
+            "F62:-x|F62:-y",
+            "F62:+x|F62:-y",
+            "F62:+x|F62:+y",
+            "F62:+y|F62:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                28.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                4.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                28.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                4.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                28.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                4.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                28.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                4.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              247.0,
+              20.0,
+              16.0
+            ],
+            [
+              357.0,
+              20.0,
+              16.0
+            ],
+            [
+              357.0,
+              140.0,
+              16.0
+            ],
+            [
+              247.0,
+              140.0,
+              16.0
+            ]
+          ],
+          "id": 63,
+          "name": "Round ballast cavity corners",
+          "param_names": [
+            "d108"
+          ],
+          "radius": "box_r-box_wall",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 64,
+          "keep_tools": false,
+          "name": "Open ballast pocket and bin register",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "Ballast Shoe",
+          "tools": [
+            "Shoe Tool"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Ballast Shoe",
+          "distance": "4",
+          "edge_names": [
+            "F59:+z|F62:-y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.000000000000004
+              ],
+              "min": [
+                242.0,
+                14.999999999999886,
+                -2.5247951877342258e-12
+              ]
+            }
+          ],
+          "edges": [
+            [
+              302.0,
+              20.0,
+              24.0
+            ]
+          ],
+          "id": 65,
+          "name": "Lead-in chamfer for lift-out bin",
+          "param_names": [
+            "d109"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+18 mm",
+            "box_y+18 mm",
+            "ballast_floor-0.3 mm"
+          ],
+          "height": "bin_bottom-ballast_floor+0.3 mm",
+          "id": 66,
+          "name": "Bin support post 1",
+          "operation": "join",
+          "param_names": [
+            "d110",
+            "d111"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+18 mm",
+            "box_y+18 mm",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 67,
+          "name": "Box rubber foot pocket 1",
+          "operation": "cut",
+          "param_names": [
+            "d112",
+            "d113"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+box_w-18 mm",
+            "box_y+18 mm",
+            "ballast_floor-0.3 mm"
+          ],
+          "height": "bin_bottom-ballast_floor+0.3 mm",
+          "id": 68,
+          "name": "Bin support post 2",
+          "operation": "join",
+          "param_names": [
+            "d114",
+            "d115"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+box_w-18 mm",
+            "box_y+18 mm",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 69,
+          "name": "Box rubber foot pocket 2",
+          "operation": "cut",
+          "param_names": [
+            "d116",
+            "d117"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+18 mm",
+            "box_y+box_d-18 mm",
+            "ballast_floor-0.3 mm"
+          ],
+          "height": "bin_bottom-ballast_floor+0.3 mm",
+          "id": 70,
+          "name": "Bin support post 3",
+          "operation": "join",
+          "param_names": [
+            "d118",
+            "d119"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+18 mm",
+            "box_y+box_d-18 mm",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 71,
+          "name": "Box rubber foot pocket 3",
+          "operation": "cut",
+          "param_names": [
+            "d120",
+            "d121"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+box_w-18 mm",
+            "box_y+box_d-18 mm",
+            "ballast_floor-0.3 mm"
+          ],
+          "height": "bin_bottom-ballast_floor+0.3 mm",
+          "id": 72,
+          "name": "Bin support post 4",
+          "operation": "join",
+          "param_names": [
+            "d122",
+            "d123"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(16 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            "box_x+box_w-18 mm",
+            "box_y+box_d-18 mm",
+            -1.0
+          ],
+          "height": "foot_depth+1 mm",
+          "id": 73,
+          "name": "Box rubber foot pocket 4",
+          "operation": "cut",
+          "param_names": [
+            "d124",
+            "d125"
+          ],
+          "participants": [
+            "Ballast Shoe"
+          ],
+          "radius": "(foot_pad+foot_clearance) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Ballast Shoe",
+          "distance": "0.3",
+          "edge_names": [
+            "F59:-z|F67:side",
+            "F59:-z|F69:side",
+            "F59:-z|F71:side",
+            "F59:-z|F73:side"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.000000000000096
+              ],
+              "min": [
+                242.0,
+                14.999999999999886,
+                -2.5247951877342258e-12
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.000000000000096
+              ],
+              "min": [
+                242.0,
+                14.999999999999886,
+                -2.5247951877342258e-12
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.000000000000096
+              ],
+              "min": [
+                242.0,
+                14.999999999999886,
+                -2.5247951877342258e-12
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                24.000000000000096
+              ],
+              "min": [
+                242.0,
+                14.999999999999886,
+                -2.5247951877342258e-12
+              ]
+            }
+          ],
+          "edges": [
+            [
+              268.2,
+              33.0,
+              0.0
+            ],
+            [
+              352.2,
+              33.0,
+              0.0
+            ],
+            [
+              268.2,
+              127.0,
+              0.0
+            ],
+            [
+              352.2,
+              127.0,
+              0.0
+            ]
+          ],
+          "id": 74,
+          "name": "Bevel box rubber foot openings",
+          "param_names": [
+            "d126"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Knock Bin"
+          ],
+          "corner": [
+            "box_x",
+            "box_y",
+            "bin_bottom"
+          ],
+          "height": "box_h-bin_bottom",
+          "id": 75,
+          "length": "box_w",
+          "name": "Knock bin outside block",
+          "operation": "new_body",
+          "param_names": [
+            "d127",
+            "d128",
+            "d129"
+          ],
+          "requested_body_names": [
+            "Knock Bin"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "box_d"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Knock Bin",
+          "edge_names": [
+            "F75:-x|F75:-y",
+            "F75:+x|F75:-y",
+            "F75:+x|F75:+y",
+            "F75:+y|F75:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                120.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                20.4
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                120.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                20.4
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                120.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                20.4
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                120.0
+              ],
+              "min": [
+                242.0,
+                15.0,
+                20.4
+              ]
+            }
+          ],
+          "edges": [
+            [
+              242.0,
+              15.0,
+              75.0
+            ],
+            [
+              362.0,
+              15.0,
+              75.0
+            ],
+            [
+              362.0,
+              145.0,
+              75.0
+            ],
+            [
+              242.0,
+              145.0,
+              75.0
+            ]
+          ],
+          "id": 76,
+          "name": "Round knock bin outer corners",
+          "param_names": [
+            "d130"
+          ],
+          "radius": "box_r",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Knock Bin",
+          "distance": "5.6",
+          "edge_names": [
+            "F75:-y|F75:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.0,
+                120.00000000000001
+              ],
+              "min": [
+                242.0,
+                15.0,
+                20.399999999999995
+              ]
+            }
+          ],
+          "edges": [
+            [
+              302.0,
+              15.0,
+              20.4
+            ]
+          ],
+          "id": 77,
+          "name": "Taper bin into ballast shoe",
+          "param_names": [
+            "d131"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Knock Bin",
+          "edge_names": [
+            "F75:+z|F75:-y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.0,
+                145.00000000000006,
+                120.00000000000001
+              ],
+              "min": [
+                242.0,
+                15.0,
+                20.399999999999775
+              ]
+            }
+          ],
+          "edges": [
+            [
+              302.0,
+              15.0,
+              120.0
+            ]
+          ],
+          "id": 78,
+          "name": "Smooth outside rim",
+          "param_names": [
+            "d132"
+          ],
+          "radius": "1",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Bin Tool"
+          ],
+          "corner": [
+            "box_x+box_wall",
+            "box_y+box_wall",
+            "bin_bottom+bin_floor"
+          ],
+          "height": "box_h-bin_bottom",
+          "id": 79,
+          "length": "box_w-2*box_wall",
+          "name": "Wet cavity tool",
+          "operation": "new_body",
+          "param_names": [
+            "d133",
+            "d134",
+            "d135"
+          ],
+          "requested_body_names": [
+            "Bin Tool"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "box_d-2*box_wall"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Bin Tool",
+          "edge_names": [
+            "F79:-x|F79:-y",
+            "F79:+x|F79:-y",
+            "F79:+x|F79:+y",
+            "F79:+y|F79:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                125.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                25.4
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                125.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                25.4
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                125.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                25.4
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                125.0
+              ],
+              "min": [
+                247.0,
+                20.0,
+                25.4
+              ]
+            }
+          ],
+          "edges": [
+            [
+              247.0,
+              20.0,
+              88.0
+            ],
+            [
+              357.0,
+              20.0,
+              88.0
+            ],
+            [
+              357.0,
+              140.0,
+              88.0
+            ],
+            [
+              247.0,
+              140.0,
+              88.0
+            ]
+          ],
+          "id": 80,
+          "name": "Round cavity walls",
+          "param_names": [
+            "d136"
+          ],
+          "radius": "box_r-box_wall",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Bin Tool",
+          "edge_names": [
+            "F79:-y|F79:-z"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                357.0,
+                140.0,
+                125.00000000000001
+              ],
+              "min": [
+                247.0,
+                20.0,
+                25.4
+              ]
+            }
+          ],
+          "edges": [
+            [
+              302.0,
+              20.0,
+              25.4
+            ]
+          ],
+          "id": 81,
+          "name": "Washable floor radius",
+          "param_names": [
+            "d137"
+          ],
+          "radius": "4",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 82,
+          "keep_tools": false,
+          "name": "Form removable wet bin",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "Knock Bin",
+          "tools": [
+            "Bin Tool"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Bearing Left"
+          ],
+          "corner": [
+            "box_x+3.5 mm",
+            "bar_y-20 mm",
+            "bin_bottom+bin_floor-0.4 mm"
+          ],
+          "height": "box_h-bin_bottom-bin_floor+0.4 mm",
+          "id": 83,
+          "length": "7.5",
+          "name": "Left dowel bearing rib",
+          "operation": "new_body",
+          "param_names": [
+            "d138",
+            "d139",
+            "d140"
+          ],
+          "requested_body_names": [
+            "Bearing Left"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "40"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Bearing Left",
+          "edge_names": [
+            "F83:+x|F83:-y",
+            "F83:+x|F83:+y"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                253.0,
+                90.0,
+                120.0
+              ],
+              "min": [
+                245.5,
+                50.0,
+                25.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                253.0,
+                90.0,
+                120.0
+              ],
+              "min": [
+                245.5,
+                50.0,
+                25.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              253.0,
+              50.0,
+              70.0
+            ],
+            [
+              253.0,
+              90.0,
+              70.0
+            ]
+          ],
+          "id": 84,
+          "name": "Round left bearing transitions",
+          "param_names": [
+            "d141"
+          ],
+          "radius": "4",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "Bearing Right"
+          ],
+          "corner": [
+            "box_x+box_w-11 mm",
+            "bar_y-20 mm",
+            "bin_bottom+bin_floor-0.4 mm"
+          ],
+          "height": "box_h-bin_bottom-bin_floor+0.4 mm",
+          "id": 85,
+          "length": "7.5",
+          "name": "Right dowel bearing rib",
+          "operation": "new_body",
+          "param_names": [
+            "d142",
+            "d143",
+            "d144"
+          ],
+          "requested_body_names": [
+            "Bearing Right"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "40"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Bearing Right",
+          "edge_names": [
+            "F85:-x|F85:-y",
+            "F85:+y|F85:-x"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                358.5,
+                90.0,
+                120.0
+              ],
+              "min": [
+                351.0,
+                50.0,
+                25.0
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "max": [
+                358.5,
+                90.0,
+                120.0
+              ],
+              "min": [
+                351.0,
+                50.0,
+                25.0
+              ]
+            }
+          ],
+          "edges": [
+            [
+              351.0,
+              50.0,
+              70.0
+            ],
+            [
+              351.0,
+              90.0,
+              70.0
+            ]
+          ],
+          "id": 86,
+          "name": "Round right bearing transitions",
+          "param_names": [
+            "d145"
+          ],
+          "radius": "4",
+          "suppressed": false,
+          "turn": "auto",
+          "type": "fillet"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 87,
+          "keep_tools": false,
+          "name": "Tie dowel bearings into walls and floor",
+          "operation": "join",
+          "suppressed": false,
+          "target": "Knock Bin",
+          "tools": [
+            "Bearing Left",
+            "Bearing Right"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            "box_x-1 mm",
+            "bar_y",
+            "bar_z"
+          ],
+          "height": "box_w+2 mm",
+          "id": 88,
+          "name": "Bore both wooden bar seats",
+          "operation": "cut",
+          "param_names": [
+            "d146",
+            "d147"
+          ],
+          "participants": [
+            "Knock Bin"
+          ],
+          "radius": "(dowel_d+dowel_fit) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body": "Knock Bin",
+          "distance": "0.7",
+          "edge_names": [
+            "F75:-x|F88:side#[F75:-x,F83:+x]",
+            "F75:+x|F88:side#[F75:+x,F85:-x]"
+          ],
+          "edge_refs": [
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.00000000000006,
+                145.00000000000006,
+                120.00000000000003
+              ],
+              "min": [
+                241.99999999999991,
+                14.999999999999915,
+                20.399999999999775
+              ]
+            },
+            {
+              "dir": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max": [
+                362.00000000000006,
+                145.00000000000006,
+                120.00000000000003
+              ],
+              "min": [
+                241.99999999999991,
+                14.999999999999915,
+                20.399999999999775
+              ]
+            }
+          ],
+          "edges": [
+            [
+              242.0,
+              70.0,
+              108.85
+            ],
+            [
+              362.0,
+              70.0,
+              108.85
+            ]
+          ],
+          "id": 89,
+          "name": "Dowel entry bevels",
+          "param_names": [
+            "d148"
+          ],
+          "suppressed": false,
+          "type": "chamfer"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            "cup_x-lock_tongue/2-lock_gap-lock_ear-0.3 mm",
+            "lock_y",
+            "lock_z"
+          ],
+          "body_names": [
+            "Steel Pin Reference"
+          ],
+          "height": "32",
+          "id": 90,
+          "name": "Quick-release shaft reference",
+          "operation": "new_body",
+          "param_names": [
+            "d149",
+            "d150"
+          ],
+          "radius": "(lock_pin) / 2",
+          "requested_body_names": [
+            "Steel Pin Reference"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            "cup_x-lock_tongue/2-lock_gap-lock_ear-3.3 mm",
+            "lock_y",
+            "lock_z"
+          ],
+          "height": "3.1",
+          "id": 91,
+          "name": "Pull head reference",
+          "operation": "join",
+          "param_names": [
+            "d151",
+            "d152"
+          ],
+          "participants": [
+            "Steel Pin Reference"
+          ],
+          "radius": "(9 mm) / 2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "base": [
+            "box_x-10 mm",
+            "bar_y",
+            "bar_z"
+          ],
+          "body_names": [
+            "Dowel Reference"
+          ],
+          "height": "box_w+20 mm",
+          "id": 92,
+          "name": "Solid hardwood bar reference",
+          "operation": "new_body",
+          "param_names": [
+            "d153",
+            "d154"
+          ],
+          "radius": "(dowel_d) / 2",
+          "requested_body_names": [
+            "Dowel Reference"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    }
+  ]
+}

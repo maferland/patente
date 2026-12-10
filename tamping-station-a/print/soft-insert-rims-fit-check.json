@@ -1,0 +1,62 @@
+{
+  "source_photos": {
+    "IMG_0268.HEIC": "63.9 mm across the widest tamper flange",
+    "IMG_0269.HEIC": "71.0 mm across the round portafilter head",
+    "IMG_0263.HEIC": "82.0 mm across both portafilter lugs",
+    "IMG_0264.HEIC": "28.3 mm axial head height"
+  },
+  "print_mesh_sha256": {
+    "tray": "7520fb9685072568b760efa841b9bb7593bb8e4066a60af6fc4fbe1c1a420c3b",
+    "cradle": "8ccc15f8295a3197881703bc1f5338c1747abcebd9ae6453dbe697551e80bfa4",
+    "seat": "257587ae1b612a6592ad234cdc014fb4dd595f9730a2407b151908586cc216f6",
+    "leveler-basket": "73990d9b3c9e2b559d99324204fec78e9bce7d39a66c463cd18ee3f40b499eab",
+    "tamper-basket": "bfef0badfd9bff20961c77c4cd440e949540350f2185679bc6473455ab019228"
+  },
+  "tray_mm": [
+    250,
+    184
+  ],
+  "front_gaps_mm": [
+    11.0,
+    11.0
+  ],
+  "cradle_bore_mm": 72.2,
+  "lug_relief_width_assumed_mm": 34,
+  "seat_inner_opening_trial_mm": 59.5,
+  "handle_width_assumed_mm": 32,
+  "basket_bores_mm": [
+    64.4,
+    65.1
+  ],
+  "cradle_unscrew_overlap_mm3": {
+    "0": 0.0,
+    "3": 0.0,
+    "10": 0.0,
+    "30": 0.0,
+    "60": 0.0,
+    "90": 0.0,
+    "120": 0.0,
+    "150": 0.0,
+    "180": 0.0,
+    "210": 0.0,
+    "240": 0.0,
+    "270": 0.0,
+    "300": 0.0,
+    "330": 0.0,
+    "360": 0.0,
+    "390": 0.0,
+    "420": 0.0,
+    "450": 0.0,
+    "480": 0.0,
+    "510": 0.0,
+    "540": 0.0,
+    "570": 0.0,
+    "600": 0.0,
+    "630": 0.0,
+    "660": 0.0,
+    "690": 0.0,
+    "720": 0.0
+  },
+  "seat_contact_overlap_mm3_at_0_3mm_down": 265.583,
+  "limits": "Portafilter underside and handle shapes are simplified gauges. Physical seating and stability are pending."
+}

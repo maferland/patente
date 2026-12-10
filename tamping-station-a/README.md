@@ -1,0 +1,260 @@
+# Tamping station A
+
+### Download and print
+
+- [Current Bambu Studio project](print/Espresso%20station%20-%20soft%20insert%20rims.3mf)
+  has the swept knock-box rim and rounded brown inserts. The editable CAD is
+  [layout-a-soft-inserts.sc](layout-a-soft-inserts.sc).
+- [Earlier fit-test baseline](print/Espresso%20station%20-%20swept%20rim.3mf)
+  is the four-plate project with the original brown insert lips.
+- The projects target the P1S with a 0.4 mm nozzle and Textured PEI. See the
+  [slice check](print/soft-insert-rims-slice-check.json) and
+  [CAD fit checks](print/soft-insert-rims-fit-check.json) for the current version.
+
+The release notes below describe the design history. Paths under `build/`
+refer to local development exports.
+
+## Soft insert rims
+
+\`layout-a-soft-inserts.sc\` adds a 0.85 mm round to the inner basket rims
+and the top edges at the finger cutouts. The cradle bore entrance and top
+edges at the handle notch have a 1 mm round. The existing outer rounds,
+tray locators, screw and seating ledges are retained.
+
+\`build/tamping-station-a/soft-inserts/Espresso station - soft insert rims.3mf\`
+updates the three parts on Plate 2. The swept-rim project remains the fit
+baseline. The reloaded exports passed the existing tool, seat, basket and
+screw motion gauges. The revised project dry-sliced all four plates on the
+P1S with brown PLA at 93.2 g on Plate 2. Physical fit is unverified.
+
+## Swept-rim bin and Bambu project
+
+`layout-a-swept-rim.sc` reshapes the knock bin rim to sweep up from
+about 101 mm at the front to 120 mm at the rear. Both edges of the rim
+have a 1 mm round. The Ø25 mm dowel and the lift-out ballast base were
+verified on the reloaded mesh. Physical impact testing is still pending.
+The box and base use the same charcoal filament in the project.
+
+`build/tamping-station-a/swept-rim/Espresso station - swept rim.3mf`
+contains all four plates and the revised bin. All four were reimported and
+dry-sliced on the P1S with their saved placements. The removable C-shaped
+seat on the brown inserts plate rests on the ledges inside the cradle.
+
+## Bambu Studio project
+
+Open `build/tamping-station-a/bambu-project/Espresso station - P1S.3mf`
+as a Bambu Studio project. It contains four plates, with the measured
+tool-fit tray and inserts, the V4.1 rounded knock bin, and the V4 ballast
+base. Filament 1 is charcoal Bambu PLA Basic. Filament 2 is brown Bambu
+PLA Basic. Each plate uses one colour.
+
+The machine profile is P1S with a 0.4 mm nozzle and Textured PEI.
+The process uses 0.20 mm layers, three walls and 15% infill. The inserts
+use tree supports from the bed. The bin uses tree supports for the
+dowel holes. The tray and the ballast base have supports off.
+The project is editable and remains unsliced. The exact file was
+reimported and all four plates dry-sliced with arrangement disabled.
+See `verification.json` alongside the project for bed, colour, and
+plate evidence. The visible Bambu window stayed on a different project.
+
+## Tool-fit draft
+
+`layout-a-tool-fit.sc` uses the retakes in IMG_0268 and IMG_0269. The
+tamper's widest flange is 63.9 mm, and its basket opens to 65.1 mm.
+The round portafilter head is 71.0 mm, the lug span is 82.0 mm, and
+the head depth is 28.3 mm. The cradle has a 72.2 mm bore, two lug reliefs,
+and a lower removable seat with a trial 59.5 mm center opening.
+A 250 × 184 mm tray accommodates the wider cradle and retains 11 mm
+between both pairs of front holders.
+
+The reloaded parts passed round gauges for the tools, assumed lug and
+handle envelopes, and sampled screw-out and lift-out motion. Actual
+seating and stability require a physical check. The two-piece
+`portafilter-fit-test.3mf` uses the real cradle top and seat to check
+the fit without printing the tray. Hold it while checking seating.
+The shortened test piece is a dimensional gauge. The fit-test, tray
+and insert plates were resliced on the P1S with their saved placement.
+See `build/tamping-station-a/tool-fit` for the files and checks.
+
+## Photo fit draft
+
+`layout-a-measurements.sc` uses the 63.2 mm leveler body reading and
+95.4 mm WDT base reading from the supplied photos. Both openings have
+1.2 mm diametral allowance. The 246 × 184 mm tray gives the wider WDT
+base room and preserves both 11 mm front gaps. The tamper bore is still
+provisional. IMG_0257 appears to measure its separate rest, and IMG_0258
+shows an axial reading. Photo interpretation and CAD gauge checks are in
+`build/tamping-station-a/measurement-draft/photo-fit-notes.json`.
+
+## Even-spaced basket study
+
+`layout-a-baskets-spaced.sc` gives the cradle and baskets two equal 11 mm
+edge-to-edge gaps on the 246 × 170 mm tray, with 9 mm outer side margins.
+The row adapts to independent basket bore sizes through the
+`basket_edge_gap` parameter. The existing tray-only and first basket-study
+files are preserved. Basket bore and rim sizing are provisional.
+The plan and fit checks are in `build/tamping-station-a/baskets-spaced`.
+
+## Lift-out basket study
+
+`layout-a-baskets-study.sc` is a clone of `layout-a-centered-v2.sc`. Two
+drop-in dishes use the existing wells, with solid bottoms to catch coffee
+grounds and 24 mm finger cutouts facing front and rear. The trial baskets
+are Ø66 mm outside and Ø62 mm inside. Each bore is separately adjustable.
+There is 7 mm between the baskets and 3 mm to the cradle at the closest
+point. Mesh checks confirmed lift-out and clearance while turning the
+cradle. Final bore, rim height and printed fit need the actual tools.
+See `build/tamping-station-a/baskets-study` for the render and checks.
+
+## Centered wide layout V2
+
+`layout-a-centered-v2.sc` aligns the puck-screen slot with the cradle centerline
+and moves the rack 11 mm in from the previous rear position. The rack has
+18.7 mm to the inner rear rim and 44 mm to the nominal cradle envelope.
+The existing cradle cleared its screw path on the exported mesh. The
+246 × 170 mm tray re-sliced on the P1S. The plate and verification record
+are in `build/tamping-station-a/centered-v2`.
+
+## Centered wide layout
+
+`layout-a-centered.sc` uses the 246 × 170 mm wide tray. The front row has
+73 mm between centers and equal 16.375 mm outer margins. The WDT center is
+halfway between the leveler and tamper centers, with approximately 5.5 mm
+of nominal clearance to each tool envelope in plan. The puck-screen rack
+has 55 mm of clearance from the cradle envelope. The original cradle
+cleared the sampled screw path at its new location. The P1S tray dry-slice
+and layout verification are in `build/tamping-station-a/centered`.
+The nominal tool envelopes still need physical checks.
+
+## Wide option · Aligned tools
+
+`layout-a-wide.sc` is a 246 × 170 mm alternative to the 234 × 160 mm V4.1 tray.
+The leveler and tamper centers share a row with 69 mm center spacing.
+The screen now sits behind the leveler. Its rack is at least 56.8 mm from
+the cradle envelope in plan, up from 35 mm. V4's threaded cradle passed
+the sampled twist-off path in the wide tray. The wide 3MF dry-sliced on
+the P1S and was resliced with the saved placement. The tool dimensions
+are still provisional.
+
+## V4.1 · Rounded knock-box rim
+
+`layout-a-v4-1.sc` has a 1.6 mm outside round and a 1 mm inside round
+around the entire bin rim. The hardwood reference has 1.5 mm end rounds.
+Round the ends of the actual dowel separately. The bin fits the V4 ballast
+shoe and uses the same Ø25 mm bar. The CAD checks covered axial dowel fit
+and the bin lift-off path. The revised bin plate re-sliced on the P1S.
+Files and the check record are in `build/tamping-station-a/v4-1`.
+
+## V4 · Hidden screw mount and knock box
+
+`layout-a-v4.sc` is the selected design. The cradle has an integral,
+right-hand screw with a 4.5 mm lead. Turn it clockwise to seat it, and
+counterclockwise up to about two turns to lift it out. The two hidden stop
+surfaces register the handle notch at the front. The cup shoulder seats
+on the tray. This release uses the cradle itself as the handle.
+
+The 120 × 130 × 120 mm knock box uses a nominal Ø25 × 140 mm hardwood
+dowel in Ø25.7 mm bores. Slip-on collars outside the walls can limit
+sideways drift. The bin lifts off a rubber-footed ballast base for cleaning.
+The base has a verified 72 × 80 × 15 mm clear envelope for removable, sealed
+ballast. The attached Admiralo 3MF supplied the wooden bar and weighted-base
+idea. V4 uses original geometry, with access to the ballast after printing.
+
+The exports in `build/tamping-station-a/v4` include the four P1S projects
+and `thread-fit-coupons.3mf`, a pair cut directly from the threaded parts.
+Bambu Studio 2.9.2.62 dry-sliced the files in PLA at 0.20 mm and then resliced
+the saved layouts. The cradle and coupon hub use build-plate-only tree
+supports. The knock-bin plate uses removable tree supports for the bores.
+
+Mesh verification sampled two complete release turns in increments of
+10° or smaller and found no interference. A 0.8 mm straight pull hit the
+thread. A 2° turn beyond the seated angle hit the stop. The bin, dowel and
+ballast were also checked on the reloaded geometry. These are motion checks.
+Printed thread fit, wear, tamping load, dowel retention and impact stability
+need a prototype. The actual portafilter and WDT base still set their
+final fit dimensions.
+
+The SolidCraft replay rebuilt all six closed bodies, including the wood
+dowel reference. All five printed bodies reload as watertight meshes.
+SolidCraft reported small triangle angles near the screw and notches.
+See `verification.json` and `production-checks.json` in the export folder.
+
+V3 explored a pin lock and is superseded.
+
+## V2 · SolidCraft
+
+`layout-a-v2.sc` is the selected, editable design. The front edge is Y = 0.
+The cradle is at X = 43 mm on the left as viewed from that edge. The V1
+OpenSCAD prototype had the opposite handedness in physical use.
+
+The tray has a rounded rim, first-layer edge relief and entry bevels on the
+four pad recesses. The cradle has a tapered heel, rounded notch roots and
+chamfered seat ledges. The exposed shell height is 54 mm. All three bodies have
+print faces assigned. The foot-pad, WDT pocket and seat dimensions are
+named SolidCraft parameters. The flat on the lift-out locator indexes the
+handle opening.
+
+The export folder is `build/tamping-station-a/v2-solidcraft`. It contains the
+assembled STEP, print-oriented STLs, and two Bambu Studio 3MF projects.
+Both projects reimported and resliced in Bambu Studio 2.9.2.62 with their
+saved placements. They use a P1S, 0.4 mm nozzle, 0.20 mm layers,
+three walls and PLA. The cradle plate uses build-plate-only tree supports.
+The tray plate uses a single colour without generated supports. The native
+project GUI could not be observed after opening the tray file.
+
+| Plate | Model time | PLA |
+| --- | --- | --- |
+| Tray | 3 h 00 min | 166.6 g |
+| Cradle and sample seat | 2 h 00 min | 52.0 g |
+
+`verification.json` records the mesh and interface checks.
+`production-checks.json` records the plate identities, package hashes and
+slice evidence. Replay `layout-a-v2-replay.json` with `solidcraft-cli eval`.
+Run `python tamping-station-a/verify_solidcraft.py build/tamping-station-a/v2-solidcraft`
+against the exported files with the pinned Python environment.
+
+The sample seat and WDT pocket still need physical dimensions. Tamping
+stability, the foot-pocket bridges and rubber adhesion need a physical test.
+
+## V1 · OpenSCAD prototype
+
+The selected A layout uses a 234 × 160 mm tray, a deep front-left cradle,
+two shallow tool wells and a rear-right WDT dock. The separate 120 × 130 mm
+knock box from the brief can stand beside it. The planned footprint with
+an 8 mm gap is 362 × 160 mm before accounting for the portafilter handle.
+
+The 54 mm cradle shell lifts straight up. A D-flat on its plug aligns the
+38 mm front notch. The shell bears on the deck around the locator. Three
+internal shelves hold a replaceable C-shaped seat. The exported sample
+seat uses a provisional 60.5 mm opening and 4 mm thickness. Set the seat
+opening, height and notch clearance from the actual basket, head and
+handle before relying on it for tamping. Check the fit and stability with
+the real portafilter before loading it.
+
+The tray has four Ø16.4 × 2.2 mm recesses for nominal Ø16 × 3 mm adhesive
+rubber pads. A pad of that thickness projects 0.8 mm below the tray.
+The WDT pocket uses a provisional Ø76 mm for the silicone base, and the
+tamper and leveler wells are Ø60.5 mm. Each well has a finger scoop.
+The puck-screen rack has a 61.5 × 3.2 mm vertical slot with a front
+finger notch sized around the brief's 58.5 × 0.8 mm screen.
+
+Keep the tray flat and the cradle upright. Evaluate the foot-pocket
+bridges and the cradle's support shelves when slicing. Nominal bounding
+boxes fit the P1S bed individually. Slicing, actual tool clearance,
+adhesion of the rubber pads and tamping under load are pending.
+
+### Rebuild V1
+
+From the repository root, with Node and a Python environment using
+`requirements-cutlery.txt`:
+
+```sh
+npm ci
+node tamping-station-a/export.mjs
+node tamping-station-a/export.mjs build/tamping-station-a/foot-parameter-check 18
+python tamping-station-a/verify.py build/tamping-station-a/v1 build/tamping-station-a/foot-parameter-check
+```
+
+The second export changes only the foot-pad diameter for the parameter
+check. The normal output contains the tray, cradle and sample seat as
+separate files for independent colour and fit changes.

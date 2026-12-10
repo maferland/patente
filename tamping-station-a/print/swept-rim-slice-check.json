@@ -1,0 +1,73 @@
+{
+  "sha256": "ac167b70048231608d7b9c7aa7fb2b0eb061653cc59a33ac05ed92483f91eca6",
+  "plates": [
+    {
+      "plate": 1,
+      "name": "Tray",
+      "parts": [
+        "Tray_1"
+      ],
+      "slot": 1,
+      "supported": false,
+      "seconds": 12899,
+      "bounds_mm": [
+        3.4999900000000004,
+        36.5,
+        252.49999000000003,
+        219.49999000000003
+      ]
+    },
+    {
+      "plate": 2,
+      "name": "Cradle and baskets",
+      "parts": [
+        "Leveler basket_1",
+        "Portafilter cradle_1",
+        "Removable cradle seat_1",
+        "Tamper basket_1"
+      ],
+      "slot": 2,
+      "supported": true,
+      "seconds": 12120,
+      "bounds_mm": [
+        40.81311,
+        42.941300000000005,
+        214.61122000000003,
+        214.27069000000003
+      ]
+    },
+    {
+      "plate": 3,
+      "name": "Swept-rim knock bin",
+      "parts": [
+        "knock-bin-swept_1"
+      ],
+      "slot": 1,
+      "supported": true,
+      "seconds": 15383,
+      "bounds_mm": [
+        51.75218,
+        68.5,
+        204.22882,
+        187.50000000000003
+      ]
+    },
+    {
+      "plate": 4,
+      "name": "Ballast base",
+      "parts": [
+        "Ballast base_1"
+      ],
+      "slot": 1,
+      "supported": false,
+      "seconds": 5995,
+      "bounds_mm": [
+        68.5,
+        63.50000000000001,
+        187.50000000000003,
+        192.50000000000003
+      ]
+    }
+  ],
+  "checks": "Saved project reimported and all four plates dry-sliced without rearranging. Physical fit and impact validation pending."
+}

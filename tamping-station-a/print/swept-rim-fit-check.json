@@ -1,0 +1,14 @@
+{
+  "front_lip_height_at_wall_midline_mm": 101.35,
+  "rear_lip_height_mm": 120.0,
+  "upper_dowel_web_min_at_sample_points_mm": 8.27,
+  "dowel_axial_clearance_test": true,
+  "shoe_lift_overlap_mm3": {
+    "0": 0.0,
+    "1.5": 0.0,
+    "6": 0.0,
+    "12": 0.0,
+    "24": 0.0
+  },
+  "physical_impact_test": "pending"
+}
