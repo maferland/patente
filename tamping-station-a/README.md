@@ -2,26 +2,44 @@
 
 ### Download and print
 
-- [Current Bambu Studio project](print/Espresso%20station%20-%20soft%20insert%20rims.3mf)
-  has the swept knock-box rim and rounded brown inserts. The editable CAD is
-  [layout-a-soft-inserts.sc](layout-a-soft-inserts.sc).
+- [Current Bambu Studio project](print/Espresso%20station%20-%20reinforced%20seat.3mf)
+  has the reinforced seat ledges and fuller basket rims. The editable CAD is
+  [layout-a-reinforced-seat.sc](layout-a-reinforced-seat.sc).
+- [First rounded insert revision](print/Espresso%20station%20-%20soft%20insert%20rims.3mf)
+  is the previous four-plate project.
 - [Earlier fit-test baseline](print/Espresso%20station%20-%20swept%20rim.3mf)
   is the four-plate project with the original brown insert lips.
 - The projects target the P1S with a 0.4 mm nozzle and Textured PEI. See the
-  [slice check](print/soft-insert-rims-slice-check.json) and
-  [CAD fit checks](print/soft-insert-rims-fit-check.json) for the current version.
+  [slice check](print/reinforced-seat-slice-check.json) and
+  [CAD fit checks](print/reinforced-seat-fit-check.json) for the current version.
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
 
+## Reinforced seat and fuller basket rims
+
+The brown print test showed that the first rim rounds were subtle and the
+seat supports looked thin. The basket walls are now 3.2 mm thick, with a
+1.45 mm round inside and out. The basket bores, drop-in plugs and height
+are the same. The wider walls leave 9.8 mm between cradle and leveler and
+8.6 mm between the baskets.
+
+Three tapered ribs widen the seat support to 14 mm per ledge and add
+backing into the cradle wall. The sections 0.5 mm inside the wall at the
+centre of the ledges measure 7.9 mm thick. The seat stays at the same
+height. The existing C-ring and tray fit the revised cradle in the CAD
+checks. Reprint the cradle and the two baskets for this revision. The
+P1S dry-slice uses 98.5 g of brown PLA for all of Plate 2. The rim feel and
+cradle strength under tamping pressure still need a physical test.
+
 ## Soft insert rims
 
-\`layout-a-soft-inserts.sc\` adds a 0.85 mm round to the inner basket rims
+`layout-a-soft-inserts.sc` adds a 0.85 mm round to the inner basket rims
 and the top edges at the finger cutouts. The cradle bore entrance and top
 edges at the handle notch have a 1 mm round. The existing outer rounds,
 tray locators, screw and seating ledges are retained.
 
-\`build/tamping-station-a/soft-inserts/Espresso station - soft insert rims.3mf\`
+`build/tamping-station-a/soft-inserts/Espresso station - soft insert rims.3mf`
 updates the three parts on Plate 2. The swept-rim project remains the fit
 baseline. The reloaded exports passed the existing tool, seat, basket and
 screw motion gauges. The revised project dry-sliced all four plates on the

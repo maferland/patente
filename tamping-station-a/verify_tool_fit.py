@@ -1,9 +1,9 @@
 """Check the measured-tool layout and a bottomless-portafilter fit envelope."""
+import argparse
 from hashlib import sha256
 import json
 import math
 from pathlib import Path
-import sys
 
 import numpy as np
 import trimesh
@@ -16,10 +16,13 @@ def cylinder(diameter, height, position):
     return trimesh.creation.cylinder(radius=diameter / 2, height=height, sections=192).apply_translation(position)
 
 
-def verify(directory):
+def verify(directory, reinforced=False):
     sizes = {"tray": [250, 184, 23.5], "cradle": [80.2, 80.2, 62.5],
              "seat": [71.45, 65.98, 4], "leveler-basket": [68.4, 68.4, 14.7],
              "tamper-basket": [69.1, 69.1, 14.7]}
+    if reinforced:
+        sizes["leveler-basket"] = [70.8, 70.8, 14.7]
+        sizes["tamper-basket"] = [71.5, 71.5, 14.7]
     shapes, hashes = {}, {}
     for name, size in sizes.items():
         path = directory / f"{name}.stl"
@@ -33,7 +36,7 @@ def verify(directory):
     tray, cradle, seat, leveler, tamper = (shapes[name] for name in sizes)
     cx, cy = 45.25, 51
     gaps = [leveler.bounds[0, 0] - cradle.bounds[1, 0], tamper.bounds[0, 0] - leveler.bounds[1, 0]]
-    np.testing.assert_allclose(gaps, [11, 11], atol=.07)
+    np.testing.assert_allclose(gaps, [9.8, 8.6] if reinforced else [11, 11], atol=.07)
     for x, y, z in ((cx, 154, 10.2), (130.55, 51, 7), (210.3, 51, 7), (170.425, 129, 8)):
         np.testing.assert_allclose(heights(tray, x, y), [0, z], atol=.02)
 
@@ -65,7 +68,7 @@ def verify(directory):
     for part in (head, lugs, handle):
         samples(cradle, part, [0, 1, 6, 18, 30])
         assert intersection_volume(seat, part) < .02
-    return {
+    report = {
         "source_photos": {"IMG_0268.HEIC": "63.9 mm across the widest tamper flange",
                           "IMG_0269.HEIC": "71.0 mm across the round portafilter head",
                           "IMG_0263.HEIC": "82.0 mm across both portafilter lugs",
@@ -82,10 +85,35 @@ def verify(directory):
         "seat_contact_overlap_mm3_at_0_3mm_down": round(contact, 3),
         "limits": "Portafilter underside and handle shapes are simplified gauges. Physical seating and stability are pending.",
     }
+    if reinforced:
+        # Sections just inside the cup wall avoid mixing the ledge with the wall.
+        root_sections = {}
+        for name, dx, dy in (("left", -1, 0), ("right", 1, 0), ("rear", 0, 1)):
+            x, y = cx + dx * 35.6, cy + dy * 35.6
+            bottom, top = heights(cradle, x, y)[-2:]
+            np.testing.assert_allclose(top, 37.5, atol=.02)
+            assert top - bottom > 7, (name, bottom, top)
+            root_sections[name] = round(float(top - bottom), 2)
+            for offset in (-6, 6):
+                radius_along_support = math.sqrt(35.6**2 - offset**2)
+                x = cx + dx * radius_along_support + dy * offset
+                y = cy + dy * radius_along_support + dx * offset
+                np.testing.assert_allclose(heights(cradle, x, y)[-1], 37.5, atol=.02)
+
+        for basket, center_x, bore in ((leveler, 130.55, 64.4), (tamper, 210.3, 65.1)):
+            for radius in (bore / 2 + .4, bore / 2 + 3.2 - .4):
+                np.testing.assert_allclose(heights(basket, center_x - radius, cy)[-1], 21.55, atol=.08)
+            np.testing.assert_allclose(heights(basket, center_x - bore / 2 - 1.6, cy)[-1], 22, atol=.02)
+        report.update(seat_ledge_root_sections_mm=root_sections, basket_wall_mm=3.2, basket_round_mm=1.45)
+    return report
 
 
 if __name__ == "__main__":
-    directory = Path(sys.argv[1])
-    report = verify(directory)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("directory", type=Path)
+    parser.add_argument("--reinforced", action="store_true")
+    args = parser.parse_args()
+    directory = args.directory
+    report = verify(directory, reinforced=args.reinforced)
     (directory / "verification.json").write_text(json.dumps(report, indent=2) + "\n")
     print({key: report[key] for key in ("tray_mm", "front_gaps_mm", "cradle_bore_mm", "basket_bores_mm", "seat_contact_overlap_mm3_at_0_3mm_down")})
