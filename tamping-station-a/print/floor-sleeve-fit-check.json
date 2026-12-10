@@ -1,0 +1,74 @@
+{
+  "source_photos": {
+    "IMG_0268.HEIC": "63.9 mm across the widest tamper flange",
+    "IMG_0269.HEIC": "71.0 mm across the round portafilter head",
+    "IMG_0263.HEIC": "82.0 mm across both portafilter lugs",
+    "IMG_0264.HEIC": "28.3 mm axial head height"
+  },
+  "print_mesh_sha256": {
+    "tray": "7520fb9685072568b760efa841b9bb7593bb8e4066a60af6fc4fbe1c1a420c3b",
+    "cradle": "baf103680c097503b47cac609c4bca7302a4d909a6dbe440c1865e2116bb0fdd",
+    "leveler-basket": "bc2d0686a0f79798d9994b32877dc542ad2ed625ffa16e7ebadba8515b0aa9ec",
+    "tamper-basket": "2eaf6c1fce868e9ebf8ea2a05e8c77c3eda7d77e87d9a18c2f7cd3b9591ef4a2",
+    "sleeve": "a1713b7e0e4d237fdb8b5075b01ae40000fc001e6fe17cd133e287b7fcf90511"
+  },
+  "tray_mm": [
+    250,
+    184
+  ],
+  "front_gaps_mm": [
+    9.8,
+    8.6
+  ],
+  "cradle_bore_mm": 73.2,
+  "lug_relief_width_assumed_mm": 34,
+  "seat_inner_opening_trial_mm": 60.5,
+  "handle_width_assumed_mm": 32,
+  "basket_bores_mm": [
+    64.4,
+    65.1
+  ],
+  "cradle_unscrew_overlap_mm3": {
+    "0": 0.0,
+    "3": 0.0,
+    "10": 0.0,
+    "30": 0.0,
+    "60": 0.0,
+    "90": 0.0,
+    "120": 0.0,
+    "150": 0.0,
+    "180": 0.0,
+    "210": 0.0,
+    "240": 0.0,
+    "270": 0.0,
+    "300": 0.0,
+    "330": 0.0,
+    "360": 0.0,
+    "390": 0.0,
+    "420": 0.0,
+    "450": 0.0,
+    "480": 0.0,
+    "510": 0.0,
+    "540": 0.0,
+    "570": 0.0,
+    "600": 0.0,
+    "630": 0.0,
+    "660": 0.0,
+    "690": 0.0,
+    "720": 0.0
+  },
+  "seat_contact_overlap_mm3_at_0_3mm_down": 222.925,
+  "limits": "Lugs and handle are simplified gauges. Handle contact, tapping and tamping loads need a physical test.",
+  "sleeve_seat_z_mm": 41.5,
+  "sleeve_height_mm": 25,
+  "sleeve_radial_clearance_nominal_mm": 0.45,
+  "sleeve_floor_test_overlap_mm3": 273.279,
+  "sleeve_blocked_turn_overlap_mm3": {
+    "-3": 58.864,
+    "3": 58.989
+  },
+  "handle_sill_z_mm": 29,
+  "handle_sill_raise_mm": 2.5,
+  "handle_opening_width_mm": 39,
+  "clear_sampled_planar_offsets_mm": 0.85
+}

@@ -2,9 +2,11 @@
 
 ### Download and print
 
-- [Current Bambu Studio project](print/Espresso%20station%20-%20integral%20seat.3mf)
-  has the one-piece cradle and fuller basket rims. The editable CAD is
-  [layout-a-integral-seat.sc](layout-a-integral-seat.sc).
+- [Current Bambu Studio project](print/Espresso%20station%20-%20floor-supported%20sleeve.3mf)
+  has the replaceable, floor-supported sleeve. The editable CAD is
+  [layout-a-floor-sleeve.sc](layout-a-floor-sleeve.sc).
+- [Integral-seat revision](print/Espresso%20station%20-%20integral%20seat.3mf)
+  is the one-piece cradle option.
 - [Reinforced removable-seat revision](print/Espresso%20station%20-%20reinforced%20seat.3mf)
   is the previous four-plate project.
 - [First rounded insert revision](print/Espresso%20station%20-%20soft%20insert%20rims.3mf)
@@ -12,11 +14,27 @@
 - [Earlier fit-test baseline](print/Espresso%20station%20-%20swept%20rim.3mf)
   is the four-plate project with the original brown insert lips.
 - The projects target the P1S with a 0.4 mm nozzle and Textured PEI. See the
-  [slice check](print/integral-seat-slice-check.json) and
-  [CAD fit checks](print/integral-seat-fit-check.json) for the current version.
+  [slice check](print/floor-sleeve-slice-check.json) and
+  [CAD fit checks](print/floor-sleeve-fit-check.json) for the current version.
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
+
+## Floor-supported portafilter sleeve
+
+The C-shaped sleeve carries the portafilter on a 25 mm wall that rests flat
+on the cradle floor. The rear guide aligns the sleeve with the handle slot.
+There is 0.45 mm nominal radial clearance around the sleeve. The handle sill
+is 2.5 mm higher than the first rounded cradle, and the 39 mm slot and
+Ø73.2 mm head opening carry over from the integral-seat version.
+
+The [assembled and lifted views](print/floor-sleeve-preview.png) use a lighter
+colour for the sleeve so its outline is easy to see. Plate 2 includes the
+matching cradle and sleeve, each set to five wall loops. Print both when
+switching from an older cradle. The existing tray and baskets still fit.
+The sleeve prints flat with supports off. All four plates dry-sliced on the
+P1S. Lift-out, floor contact, guide engagement and tool clearance passed
+the mesh checks. Print fit and tamping strength still need physical testing.
 
 ## Integral portafilter seat
 

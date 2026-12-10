@@ -16,15 +16,19 @@ def cylinder(diameter, height, position):
     return trimesh.creation.cylinder(radius=diameter / 2, height=height, sections=192).apply_translation(position)
 
 
-def verify(directory, reinforced=False, integrated=False):
+def verify(directory, reinforced=False, integrated=False, sleeve=False):
     sizes = {"tray": [250, 184, 23.5], "cradle": [80.2, 80.2, 62.5],
              "seat": [71.45, 65.98, 4], "leveler-basket": [68.4, 68.4, 14.7],
              "tamper-basket": [69.1, 69.1, 14.7]}
-    if reinforced or integrated:
+    wide_baskets = reinforced or integrated or sleeve
+    wide_cradle = integrated or sleeve
+    if wide_baskets:
         sizes["leveler-basket"] = [70.8, 70.8, 14.7]
         sizes["tamper-basket"] = [71.5, 71.5, 14.7]
-    if integrated:
+    if integrated or sleeve:
         del sizes["seat"]
+    if sleeve:
+        sizes["sleeve"] = [72.3, 65.99, 25]
     shapes, hashes = {}, {}
     for name, size in sizes.items():
         path = directory / f"{name}.stl"
@@ -36,10 +40,10 @@ def verify(directory, reinforced=False, integrated=False):
         hashes[name] = sha256(path.read_bytes()).hexdigest()
 
     tray, cradle, leveler, tamper = (shapes[name] for name in ("tray", "cradle", "leveler-basket", "tamper-basket"))
-    seat = shapes.get("seat")
+    seat = shapes.get("sleeve") if sleeve else shapes.get("seat")
     cx, cy = 45.25, 51
     gaps = [leveler.bounds[0, 0] - cradle.bounds[1, 0], tamper.bounds[0, 0] - leveler.bounds[1, 0]]
-    np.testing.assert_allclose(gaps, [9.8, 8.6] if reinforced or integrated else [11, 11], atol=.07)
+    np.testing.assert_allclose(gaps, [9.8, 8.6] if wide_baskets else [11, 11], atol=.07)
     for x, y, z in ((cx, 154, 10.2), (130.55, 51, 7), (210.3, 51, 7), (170.425, 129, 8)):
         np.testing.assert_allclose(heights(tray, x, y), [0, z], atol=.02)
 
@@ -81,9 +85,9 @@ def verify(directory, reinforced=False, integrated=False):
         "print_mesh_sha256": hashes,
         "tray_mm": [250, 184],
         "front_gaps_mm": [round(float(g), 2) for g in gaps],
-        "cradle_bore_mm": 73.2 if integrated else 72.2,
+        "cradle_bore_mm": 73.2 if wide_cradle else 72.2,
         "lug_relief_width_assumed_mm": 34,
-        "seat_inner_opening_trial_mm": 60.5 if integrated else 59.5,
+        "seat_inner_opening_trial_mm": 60.5 if wide_cradle else 59.5,
         "handle_width_assumed_mm": 32,
         "basket_bores_mm": [64.4, 65.1],
         "cradle_unscrew_overlap_mm3": twist_overlap,
@@ -124,14 +128,33 @@ def verify(directory, reinforced=False, integrated=False):
         # Support runs around the full remainder of the cup wall beyond the handle opening.
         np.testing.assert_array_equal(supported_angles, np.arange(36, 325, 3))
         assert min(support_depths) >= 24.99
+        report.update(integral_seat_z_mm=41.5, min_sampled_solid_depth_mm=round(float(min(support_depths)), 2),
+                      seat_arc_sampled_degrees=int(supported_angles[-1] - supported_angles[0]))
+    if sleeve:
+        samples(cradle, seat, np.arange(0, 51, 2))
+        for angle in range(39, 322, 3):
+            theta = math.radians(angle)
+            x, y = cx + 33.5 * math.sin(theta), cy - 33.5 * math.cos(theta)
+            np.testing.assert_allclose(heights(seat, x, y), [16.5, 41.5], atol=.03)
+            np.testing.assert_allclose(heights(cradle, x, y)[-1], 16.5, atol=.02)
+        floor_contact = intersection_volume(cradle, shifted(seat, -.3))
+        assert floor_contact > 150, floor_contact
+        key_intersections = {}
+        for angle in (-3, 3):
+            turn = trimesh.transformations.rotation_matrix(math.radians(angle), [0, 0, 1], [cx, cy, 0])
+            key_intersections[angle] = round(intersection_volume(cradle, seat.copy().apply_transform(turn)), 3)
+        assert min(key_intersections.values()) > 12, key_intersections
+        report.update(sleeve_seat_z_mm=41.5, sleeve_height_mm=25, sleeve_radial_clearance_nominal_mm=.45,
+                      sleeve_floor_test_overlap_mm3=round(floor_contact, 3), sleeve_blocked_turn_overlap_mm3=key_intersections)
+    if wide_cradle:
         np.testing.assert_allclose(heights(cradle, cx, cy - 36)[-1], 29, atol=.02)
         np.testing.assert_allclose(heights(cradle, cx, cy)[-1], 16.5, atol=.02)
         for x, y in ((-.85, 0), (.85, 0), (0, -.85), (0, .85)):
             for part in (head, lugs, handle):
                 assert intersection_volume(cradle, part.copy().apply_translation([x, y, 0])) < .04
+                if sleeve:
+                    assert intersection_volume(seat, part.copy().apply_translation([x, y, 0])) < .04
         report.update(
-            integral_seat_z_mm=41.5, min_sampled_solid_depth_mm=round(float(min(support_depths)), 2),
-            seat_arc_sampled_degrees=int(supported_angles[-1] - supported_angles[0]),
             handle_sill_z_mm=29, handle_sill_raise_mm=2.5, handle_opening_width_mm=39,
             clear_sampled_planar_offsets_mm=.85,
             limits="Lugs and handle are simplified gauges. Handle contact, tapping and tamping loads need a physical test.",
@@ -145,8 +168,9 @@ if __name__ == "__main__":
     revision = parser.add_mutually_exclusive_group()
     revision.add_argument("--reinforced", action="store_true")
     revision.add_argument("--integrated", action="store_true")
+    revision.add_argument("--sleeve", action="store_true")
     args = parser.parse_args()
     directory = args.directory
-    report = verify(directory, reinforced=args.reinforced, integrated=args.integrated)
+    report = verify(directory, reinforced=args.reinforced, integrated=args.integrated, sleeve=args.sleeve)
     (directory / "verification.json").write_text(json.dumps(report, indent=2) + "\n")
     print({key: report[key] for key in ("tray_mm", "front_gaps_mm", "cradle_bore_mm", "basket_bores_mm", "seat_contact_overlap_mm3_at_0_3mm_down")})
