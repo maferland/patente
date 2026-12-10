@@ -2,19 +2,41 @@
 
 ### Download and print
 
-- [Current Bambu Studio project](print/Espresso%20station%20-%20reinforced%20seat.3mf)
-  has the reinforced seat ledges and fuller basket rims. The editable CAD is
-  [layout-a-reinforced-seat.sc](layout-a-reinforced-seat.sc).
+- [Current Bambu Studio project](print/Espresso%20station%20-%20integral%20seat.3mf)
+  has the one-piece cradle and fuller basket rims. The editable CAD is
+  [layout-a-integral-seat.sc](layout-a-integral-seat.sc).
+- [Reinforced removable-seat revision](print/Espresso%20station%20-%20reinforced%20seat.3mf)
+  is the previous four-plate project.
 - [First rounded insert revision](print/Espresso%20station%20-%20soft%20insert%20rims.3mf)
   is the previous four-plate project.
 - [Earlier fit-test baseline](print/Espresso%20station%20-%20swept%20rim.3mf)
   is the four-plate project with the original brown insert lips.
 - The projects target the P1S with a 0.4 mm nozzle and Textured PEI. See the
-  [slice check](print/reinforced-seat-slice-check.json) and
-  [CAD fit checks](print/reinforced-seat-fit-check.json) for the current version.
+  [slice check](print/integral-seat-slice-check.json) and
+  [CAD fit checks](print/integral-seat-fit-check.json) for the current version.
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
+
+## Integral portafilter seat
+
+The removable ring and all ledges are replaced by a seat built into the
+cradle at the original 41.5 mm seating plane. The stepped bore leaves a
+radial shoulder 6.35 mm wide before the edge round. Solid backing runs down
+to the floor along the shoulder, with a break for the handle opening.
+Mesh sections at 3° intervals measured 30 mm of continuous material at
+the sampled shoulder radius throughout the 288° supported arc.
+
+The portafilter bore is Ø73.2 mm and the center well is Ø60.5 mm, each 1 mm
+wider. The handle slot is 39 mm wide and its sill is 2.5 mm higher. The
+measured head gauge clears at 0.85 mm offsets in each cardinal direction.
+The actual handle shape determines where it rests on the sill. Tapping
+and tamping loads still need physical testing.
+
+Only the cradle needs reprinting. The P1S project applies five wall loops
+to the cradle and keeps the existing global profile. Plate 2 contains
+three parts and dry-slices at about 110 g of brown PLA. The tray interface,
+baskets and knock box are compatible with the prior version.
 
 ## Reinforced seat and fuller basket rims
 
