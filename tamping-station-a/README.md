@@ -2,6 +2,9 @@
 
 ### Download and print
 
+- [Tighter knock-box socket samples](print/Knock%20box%20-%20snug%20socket%20fit%20samples.3mf)
+  compares two deeper fits on the printed ballast base before another bin
+  reprint.
 - [Knock-box socket retrofit](print/Knock%20box%20-%20post%20socket%20retrofit.3mf)
   pairs a revised bin with the existing ballast base. The project includes
   a small fit sample and the full replacement bin on separate plates.
@@ -26,6 +29,21 @@
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
+
+## Deeper knock-box socket fit samples
+
+The first Ø16.4 mm sample had more play than desired. Both new samples use
+7 mm of post engagement instead of 5. The tapered entrance carries over.
+One dot identifies the Ø16.2 mm sample. Two dots identify the Ø16.1 mm sample.
+The wall thicknesses are 3.4 mm and 3.45 mm, respectively.
+
+Print both samples on the single test plate, clear the supports and try
+each on the same post. The preferred fit seats all the way and can still
+be pulled off by hand. The plate dry-sliced at 17 minutes and 8.4 g of PLA.
+The checks use the original base and ballast volume.
+The saved SolidCraft source opens at Ø16.2 mm. Set `knock_socket_bore` to
+16.1 mm to reproduce the second sample. The full-bin 3MF above still uses
+the original 5 mm-deep sockets, pending the physical fit result.
 
 ## Knock-box sockets for the existing ballast base
 

@@ -1,0 +1,81 @@
+{
+  "project_sha256": "ac69a8e4bfca663400b0c5925eaeb95bea94fd5254f8e1f3fbfa5b2f064c02c3",
+  "printer": "Bambu Lab P1S",
+  "bed": "Textured PEI Plate",
+  "layer_height_mm": 0.2,
+  "layers": 71,
+  "objects": [
+    "Socket A - 16.2 mm - one dot_1",
+    "Socket B - 16.1 mm - two dots_1"
+  ],
+  "seconds": 1030.0,
+  "grams": 8.42,
+  "cases": [
+    {
+      "printed_ballast_base_mesh_sha256": "fd233bbd9db066fb465c1e0a8e3e583a1fe6330caa3777c5a7e450e243de94eb",
+      "revised_bin_mesh_sha256": "30b217778b9e9755b4652b6826f6cce74b126efb7cfff1c4c72c683f28068557",
+      "socket_bore_nominal_mm": 16.2,
+      "socket_bore_measured_mm": 16.185,
+      "socket_wall_mm": 3.4,
+      "socket_engagement_mm": 7.0,
+      "nominal_radial_clearance_mm": 0.1,
+      "sample_mark_count": 1,
+      "bin_lift_overlap_mm3_by_height": {
+        "0": 0.0,
+        "0.5": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "12": 0.0,
+        "24": 0.0
+      },
+      "protected_bin_upper_overlap_fraction": 0.999388,
+      "ballast_clearance_mm": [
+        72,
+        80,
+        15
+      ],
+      "dowel_clearance_test": "Passed at five axial positions",
+      "limits": "The sample uses the real corner geometry. Printed fit, pull-off force and retention under impacts require a physical test.",
+      "sample_stl_sha256": "f59493944250e4899c2a7b3f71f6287d13ce9bde0da19d5d6ec52be519d045b3"
+    },
+    {
+      "printed_ballast_base_mesh_sha256": "fd233bbd9db066fb465c1e0a8e3e583a1fe6330caa3777c5a7e450e243de94eb",
+      "revised_bin_mesh_sha256": "32725f7e9a9a1252d02b47f9ddcd464592c01448c9b0298bb162409b6cce04fd",
+      "socket_bore_nominal_mm": 16.1,
+      "socket_bore_measured_mm": 16.086,
+      "socket_wall_mm": 3.45,
+      "socket_engagement_mm": 7.0,
+      "nominal_radial_clearance_mm": 0.05,
+      "sample_mark_count": 2,
+      "bin_lift_overlap_mm3_by_height": {
+        "0": 0.0,
+        "0.5": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "12": 0.0,
+        "24": 0.0
+      },
+      "protected_bin_upper_overlap_fraction": 0.999388,
+      "ballast_clearance_mm": [
+        72,
+        80,
+        15
+      ],
+      "dowel_clearance_test": "Passed at five axial positions",
+      "limits": "The sample uses the real corner geometry. Printed fit, pull-off force and retention under impacts require a physical test.",
+      "sample_stl_sha256": "17ee335bc0f33038546c7eeea8c07172e2b4024d91f4940a4d08268c703ff349"
+    }
+  ]
+}
