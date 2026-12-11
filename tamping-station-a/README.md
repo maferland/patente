@@ -2,6 +2,9 @@
 
 ### Download and print
 
+- [Knock-box socket retrofit](print/Knock%20box%20-%20post%20socket%20retrofit.3mf)
+  pairs a revised bin with the existing ballast base. The project includes
+  a small fit sample and the full replacement bin on separate plates.
 - [Flat-deck fit test](print/Espresso%20station%20-%20flat%20deck%20fit%20test.3mf)
   prints a single, nearly solid insert for the existing keyed cradle. Use it
   to establish where the actual portafilter bears before sizing the liner
@@ -23,6 +26,23 @@
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
+
+## Knock-box sockets for the existing ballast base
+
+The first print could move on the ballast base. Four sockets on the underside
+of the revised bin fit the existing Ø16 mm posts. The sockets have a Ø16.4 mm
+bore, 3.3 mm walls, a tapered entry and 5 mm of engagement. Each opens toward
+the ballast so the original 72 × 80 × 15 mm weight envelope remains available.
+The post tops still bear directly on the bin floor.
+
+[The underside view](print/knock-bin-post-socket-preview.png) shows how the
+sockets match the base. Print Plate 1 and clear the supports from the sample
+before trying it on an existing post. The sample is a crop of the actual
+bin corner. Plate 2 prints the entire revised bin. Reuse the base and dowel.
+The P1S dry-slice estimates 8 minutes and 3.7 g for the sample, and 4 hours
+35 minutes and 217 g for the bin with snug supports.
+The assembled meshes cleared the base and dowel through the sampled motions.
+Printed grip, simultaneous fit and retention under impacts need testing.
 
 ## Flat-deck fit test
 

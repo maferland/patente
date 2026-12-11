@@ -1,0 +1,28 @@
+{
+  "printed_ballast_base_mesh_sha256": "fd233bbd9db066fb465c1e0a8e3e583a1fe6330caa3777c5a7e450e243de94eb",
+  "revised_bin_mesh_sha256": "952d3f0890d6eb735ef2097b658bda9bfd952928fead6a216fa1fc617398bef4",
+  "socket_bore_nominal_mm": 16.4,
+  "socket_wall_mm": 3.3,
+  "socket_engagement_mm": 5,
+  "nominal_radial_clearance_mm": 0.2,
+  "bin_lift_overlap_mm3_by_height": {
+    "0": 0.0,
+    "0.5": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "12": 0.0,
+    "24": 0.0
+  },
+  "protected_bin_upper_overlap_fraction": 0.999388,
+  "ballast_clearance_mm": [
+    72,
+    80,
+    15
+  ],
+  "dowel_clearance_test": "Passed at five axial positions",
+  "limits": "The sample uses the real corner geometry. Printed fit, pull-off force and retention under impacts require a physical test."
+}
