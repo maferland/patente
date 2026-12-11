@@ -1,0 +1,13 @@
+{
+  "project_sha256": "4a870949bf4457cd08781058f57c910bb0fd99a7efb7e791c2809f22efdbf3a7",
+  "mesh_sha256": "32725f7e9a9a1252d02b47f9ddcd464592c01448c9b0298bb162409b6cce04fd",
+  "source_fit_sample": "two dots",
+  "socket_bore_mm": 16.1,
+  "socket_engagement_mm": 7,
+  "printer": "Bambu Lab P1S",
+  "bed": "Textured PEI Plate",
+  "layers": 628,
+  "duration_seconds": 17034.9,
+  "grams": 222.83,
+  "supports": "Normal (auto), Snug"
+}

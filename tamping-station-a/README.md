@@ -2,10 +2,13 @@
 
 ### Download and print
 
+- [Selected knock-bin replacement](print/Knock%20box%20-%2016.1%20mm%20sockets.3mf)
+  uses the two-dot fit on all four sockets. It prints the bin by itself
+  for the ballast base you already printed.
 - [Tighter knock-box socket samples](print/Knock%20box%20-%20snug%20socket%20fit%20samples.3mf)
   compares two deeper fits on the printed ballast base before another bin
   reprint.
-- [Knock-box socket retrofit](print/Knock%20box%20-%20post%20socket%20retrofit.3mf)
+- [First knock-box socket retrofit](print/Knock%20box%20-%20post%20socket%20retrofit.3mf)
   pairs a revised bin with the existing ballast base. The project includes
   a small fit sample and the full replacement bin on separate plates.
 - [Flat-deck fit test](print/Espresso%20station%20-%20flat%20deck%20fit%20test.3mf)
@@ -30,6 +33,17 @@
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
 
+## Selected knock-bin replacement
+
+The user preferred the two-dot sample on the printed ballast base. The
+replacement bin applies that Ø16.1 mm bore and 7 mm engagement at all four
+posts. The walls are 3.45 mm thick before the tapered entry. The plate
+contains just the bin. Reuse the original ballast base and 25 mm dowel.
+The CAD source is [layout-a-selected-sockets.sc](layout-a-selected-sockets.sc).
+The P1S dry-slice estimates 4 hours 44 minutes and 223 g of PLA. The geometry
+matches the bin used to crop the two-dot sample. Simultaneous
+fit across all four posts and retention under impacts need a physical test.
+
 ## Deeper knock-box socket fit samples
 
 The first Ø16.4 mm sample had more play than desired. Both new samples use
@@ -42,8 +56,8 @@ each on the same post. The preferred fit seats all the way and can still
 be pulled off by hand. The plate dry-sliced at 17 minutes and 8.4 g of PLA.
 The checks use the original base and ballast volume.
 The saved SolidCraft source opens at Ø16.2 mm. Set `knock_socket_bore` to
-16.1 mm to reproduce the second sample. The full-bin 3MF above still uses
-the original 5 mm-deep sockets, pending the physical fit result.
+16.1 mm to reproduce the second sample. The selected replacement uses the
+second sample's dimensions.
 
 ## Knock-box sockets for the existing ballast base
 
