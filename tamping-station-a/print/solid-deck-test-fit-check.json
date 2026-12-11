@@ -1,0 +1,13 @@
+{
+  "cradle_mesh_sha256": "3fafc521fa95cf5f92c1378a534fec81bf831290fc74ebcf7d61a3367b7a5714",
+  "prototype_mesh_sha256": "731a4b3a634903840d8d0d5f6dc941fd5b6deb03c5a3b424978aef76c25e9cc9",
+  "seat_height_above_cradle_floor_mm": 25,
+  "flat_deck_area_mm2": 3912.4,
+  "max_lift_overlap_mm3": 0.0,
+  "floor_contact_overlap_mm3_at_0_3mm_down": 1064.755,
+  "key_blocked_turn_overlap_mm3": {
+    "-3": 58.857,
+    "3": 58.979
+  },
+  "limits": "The flat surface is for finding the actual contact points. Portafilter rim, basket and handle contact require a physical test."
+}

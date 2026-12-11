@@ -1,0 +1,14 @@
+{
+  "project_sha256": "01bcaeaf18f913a9c6f9af9cac2741ea81fef4351f19a596f9ad47fa31fe2907",
+  "printer": "Bambu Lab P1S",
+  "bed": "Textured PEI Plate",
+  "layer_height_mm": 0.2,
+  "walls": 5,
+  "supports": false,
+  "plates": 1,
+  "parts": [
+    "Flat deck fit prototype"
+  ],
+  "estimated_seconds": 2218.9,
+  "estimated_grams": 36.73
+}

@@ -2,6 +2,10 @@
 
 ### Download and print
 
+- [Flat-deck fit test](print/Espresso%20station%20-%20flat%20deck%20fit%20test.3mf)
+  prints a single, nearly solid insert for the existing keyed cradle. Use it
+  to establish where the actual portafilter bears before sizing the liner
+  and basket relief. See the [preview](print/solid-deck-test-preview.png).
 - [Current Bambu Studio project](print/Espresso%20station%20-%20floor-supported%20sleeve.3mf)
   has the replaceable, floor-supported sleeve. The editable CAD is
   [layout-a-floor-sleeve.sc](layout-a-floor-sleeve.sc).
@@ -19,6 +23,21 @@
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
+
+## Flat-deck fit test
+
+The first physical sleeve test showed that the portafilter could still rock.
+The fit prototype replaces the open sleeve with a continuous flat bearing
+surface at the same 25 mm seating height. The rear key and lower relief fit
+the existing floor-sleeve cradle. A short front opening clears the handle,
+and a larger cut below it clears the fixed sill during insertion.
+
+The file contains only the prototype insert. It prints face down to keep the
+contact surface flat. The P1S dry-slice estimates 37 minutes and 36.7 g of PLA.
+The mesh passed the lift-out and guide checks against the exact cradle mate.
+Use the empty portafilter and check for rocking, then use paper strips to see
+where the metal rim, basket, and handle make contact. The final basket relief
+and liner recess depend on that test.
 
 ## Floor-supported portafilter sleeve
 
