@@ -1,0 +1,88 @@
+{
+  "project_sha256": "29d049047fdd747281553dacd25b6dca339eb0d8950a533e36fa9d9ffb45f12d",
+  "sources": {
+    "Espresso station - floor-supported sleeve.3mf": "d3b5a7e869b174762e5e01bba49611a21cb347d66a0b52914c49e93ad7d16df2",
+    "Knock box - 16.1 mm sockets.3mf": "4a870949bf4457cd08781058f57c910bb0fd99a7efb7e791c2809f22efdbf3a7",
+    "Espresso station - flat deck fit test.3mf": "01bcaeaf18f913a9c6f9af9cac2741ea81fef4351f19a596f9ad47fa31fe2907"
+  },
+  "plates": [
+    {
+      "plate": 1,
+      "name": "Tray",
+      "objects_and_filament_slots": [
+        [
+          "Tray_1",
+          "1"
+        ]
+      ],
+      "layers": 118,
+      "seconds": 12914.0,
+      "grams": 200.2
+    },
+    {
+      "plate": 2,
+      "name": "Cradle and baskets",
+      "objects_and_filament_slots": [
+        [
+          "Leveler basket_1",
+          "2"
+        ],
+        [
+          "Portafilter cradle_1",
+          "2"
+        ],
+        [
+          "Tamper basket_1",
+          "2"
+        ]
+      ],
+      "layers": 312,
+      "seconds": 16604.3,
+      "grams": 100.32
+    },
+    {
+      "plate": 3,
+      "name": "Knock bin - selected 16.1 mm sockets",
+      "objects_and_filament_slots": [
+        [
+          "Knock bin - 16.1 mm sockets_1",
+          "1"
+        ]
+      ],
+      "layers": 628,
+      "seconds": 17046.2,
+      "grams": 222.83
+    },
+    {
+      "plate": 4,
+      "name": "Ballast base",
+      "objects_and_filament_slots": [
+        [
+          "Ballast base_1",
+          "1"
+        ]
+      ],
+      "layers": 120,
+      "seconds": 5995.9,
+      "grams": 80.21
+    },
+    {
+      "plate": 5,
+      "name": "Optional flat-deck fit test",
+      "objects_and_filament_slots": [
+        [
+          "Flat deck fit prototype_1",
+          "1"
+        ]
+      ],
+      "layers": 125,
+      "seconds": 2218.9,
+      "grams": 36.73
+    }
+  ],
+  "printer": "Bambu Lab P1S",
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "default_walls": 3,
+  "bed": "Textured PEI Plate"
+}

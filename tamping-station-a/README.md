@@ -2,6 +2,10 @@
 
 ### Download and print
 
+- [Combined Bambu Studio project](print/Espresso%20station%20-%20selected%20print%20plates.3mf)
+  includes the tray, cradle and baskets, selected knock bin, matching
+  ballast base, and optional flat-deck fit test. Use Plate 3 to replace
+  only the bin. See the [slice check](print/combined-project-slice-check.json).
 - [Selected knock-bin replacement](print/Knock%20box%20-%2016.1%20mm%20sockets.3mf)
   uses the two-dot fit on all four sockets. It prints the bin by itself
   for the ballast base you already printed.
@@ -15,7 +19,7 @@
   prints a single, nearly solid insert for the existing keyed cradle. Use it
   to establish where the actual portafilter bears before sizing the liner
   and basket relief. See the [preview](print/solid-deck-test-preview.png).
-- [Current Bambu Studio project](print/Espresso%20station%20-%20floor-supported%20sleeve.3mf)
+- [Earlier floor-supported sleeve project](print/Espresso%20station%20-%20floor-supported%20sleeve.3mf)
   has the replaceable, floor-supported sleeve. The editable CAD is
   [layout-a-floor-sleeve.sc](layout-a-floor-sleeve.sc).
 - [Integral-seat revision](print/Espresso%20station%20-%20integral%20seat.3mf)
@@ -32,6 +36,29 @@
 
 The release notes below describe the design history. Paths under `build/`
 refer to local development exports.
+
+## Combined print project and dowel
+
+Use a smooth Ø25 × 140 mm hardwood dowel in the Ø25.7 mm bores. Centered
+in the 120 mm-wide bin, it projects about 10 mm on each side. Ease the ends
+to help them enter the bores. The printed socket retrofit matches the
+original ballast base.
+
+The combined project uses the P1S, 0.4 mm nozzle, Textured PEI, 0.20 mm
+layers and the verified three-wall PLA profile. All five plates dry-sliced.
+The bin uses snug supports and estimates 4 hours 44 minutes and 223 g.
+
+| Plate | Parts | Filament |
+| --- | --- | --- |
+| 1 | Tray | Charcoal PLA |
+| 2 | Cradle and both baskets | Brown PLA |
+| 3 | Selected knock bin with Ø16.1 mm sockets | Charcoal PLA |
+| 4 | Original ballast base | Charcoal PLA |
+| 5 | Optional flat-deck fit prototype | Charcoal PLA |
+
+The flat deck is still a fit prototype. The final liner and basket relief
+depend on that test. Full four-post fit and retention of the knock bin under
+impacts still need a physical check.
 
 ## Selected knock-bin replacement
 
